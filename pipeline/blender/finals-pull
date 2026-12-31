@@ -1,0 +1,19 @@
+#!/bin/bash
+# ./finals-pull [minutes]     brings the finished film-size takes back and lays the real moments onto their cards: ../assets/v2/3d/<take>.mp4 -> ../assets/v2/takes/<take>.mp4. Every 40 s, or once without a number
+#   RENDER_HOST, RENDER_DIR, RENDER_SSH as in ./r. RENDER_HOST=local: the takes were rendered here and lie in ../assets/v2/3d/ already
+cd "$(dirname "$0")"; : "${RENDER_HOST:?RENDER_HOST is not set (local = this machine)}"; T=${RENDER_SSH:-ssh}; H=$RENDER_HOST; PY=${PYTHON:-python3}
+O=../assets/v2/3d; F=$O/film; mkdir -p $F $O/.final ../assets/v2/takes; end=$(( $(date +%s) + ${1:-0} * 60 ))
+there() { if [ "$H" = local ]; then bash -c "cd .. && $1"; else $T "$H" "cd $RENDER_DIR && $1"; fi; }
+get() { if [ "$H" = local ]; then rsync -rt "$@" ../assets/v2/3d/ $F/; else rsync -rt -e "$T" "$@" "$H:$RENDER_DIR/assets/v2/3d/" $F/; fi; }
+while :; do
+  ok=$(there "grep -o ' [A-Za-z0-9-]* ok ' blender/out/film/finals.log | sort -u | tr -d '\n'" | sed 's/ ok / /g')
+  for n in $ok; do
+    get --include "/$n.mp4" --include "/$n-matte.mp4" --include "/$n-cards.json" --include "/$n-hand.json" --exclude '*' 2>/dev/null
+    f=$F/$n.mp4; t=../assets/v2/takes/$n.mp4; [ -e "$f" ] || continue
+    # by content, not by the clock: a file caught while the other side was still writing it is done again as soon as the whole one is here
+    sig=$(cksum "$F/$n".mp4 "$F/$n"-*.* 2>/dev/null | tr '\n' ' '); [ "$sig" = "$(cat "$O/.final/$n.sig" 2>/dev/null)" ] && continue; ffprobe -v error "$f" 2>/dev/null || continue
+    for x in .mp4 -matte.mp4 -cards.json -hand.json; do [ -e "$F/$n$x" ] && cp -p "$F/$n$x" "$O/$n$x"; done
+    if [ "$n" = 88-towel ]; then nice "$PY" ../compose/hand.py "$n" || continue; elif [ -e "$F/$n-cards.json" ]; then nice "$PY" ../compose/events.py "$n" | tail -1; [ "$n" = D ] && nice "$PY" ../compose/hen.py "$t" "${t%.mp4}-hen.mp4" -4 && mv "${t%.mp4}-hen.mp4" "$t"; else cp "$f" "$t.tmp" && mv "$t.tmp" "$t"; fi; echo "$sig" > "$O/.final/$n.sig"; echo "FILM $n $(date +%H:%M)"
+  done
+  [ "$(date +%s)" -ge $end ] && exit; sleep 40
+done

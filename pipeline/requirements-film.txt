@@ -1,0 +1,7 @@
+# everything else: cards, water on the glass, 60 fps joins, sound. The versions the film was made with
+-r requirements.txt
+scipy==1.18.1
+opencv-python-headless==5.1.0.95
+scikit-image==0.26.0
+soundfile==0.14.0
+pyloudnorm==0.2.0

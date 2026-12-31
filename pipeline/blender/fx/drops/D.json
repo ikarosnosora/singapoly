@@ -1,0 +1,8 @@
+{
+  "clip": "city/34",
+  "ior": 1.333,
+  "seed": 894,
+  "count": 250,
+  "minimum_radius": 0.0021,
+  "maximum_radius": 0.0128
+}

@@ -1,0 +1,21 @@
+#!/bin/bash
+# renders on a rented machine, never on the small one it is written on.
+#   export RENDER_HOST=<user@machine> RENDER_DIR=<folder of pipeline/ there>          RENDER_SSH="ssh -p <port>" if it needs more
+#   ./r A2 test 0,1.5      stills with the film's own light, 540 x 960 (WIDE=1920 for film size, SPP=48 for clean)
+#   ./r A2 strip           the whole action, small, with a little mp4
+#   ./r model hawker       ./go models/hawker.py there; brings back out/hawker*.png, the sheet and the .blend
+#   ./r py fx/tape_bake.py a b     any script of this folder
+#   LOW=1 in front          for pieces that are not in the film yet: waits until nobody else waits
+# It sends changed code first, waits for a free lane, brings the pictures back to out/film/<shot>/, <shot>-test.jpg, <shot>-strip.jpg/.mp4. Several calls at once are fine.
+# Never sent: photographs and clips. cards.json holds names, crops and mean colours, no pictures
+cd "$(dirname "$0")"; : "${RENDER_HOST:?RENDER_HOST is not set}" "${RENDER_DIR:?RENDER_DIR is not set}"; T=${RENDER_SSH:-ssh}; H=$RENDER_HOST; R=$RENDER_DIR/blender
+again() { for i in 1 2 3 4 5; do "$@" && return; sleep $((i * 2)); done; echo "NOT DONE: $*" >&2; return 1; }
+[ -e ../cards.json ] && { cmp -s ../cards.json fx/cards.json || cp ../cards.json fx/cards.json; }
+again rsync -rtz -e "$T" --exclude __pycache__ --include '/tex/hand/fist-mask.png' --include '/tex/hand/fist.json' --exclude '/tex/hand/*' *.py go shot takes-final lane fx models shots sim tex hdri "$H:$R/" || exit 1
+E="LOW=${LOW:-0} DRESS=${DRESS:-1} WIDE=$WIDE SPP=$SPP"; E=${E/WIDE= /}; E=${E/%SPP=/}
+case "$1" in
+  model) $T "$H" "cd $R; LOW=${LOW:-0} ./lane ./go models/$2.py $3 2>&1 | grep -v HIP | tail -25"; rsync -rt -e "$T" --include "$2*" --exclude '*' "$H:$R/out/" out/;;
+  py) shift; $T "$H" "cd $R; $E ./lane python $* 2>&1 | grep -vE '^[0-9:.]+ +(render|blend|cycles|bke|wm|color)|^Fra:|^Saved|HIP' | tail -40";;
+  *) n=$1; $T "$H" "cd $R; mkdir -p out/film; $E ./lane python film.py $* > out/film/$n-$$.log 2>&1; grep -E 'FRAME|Error|Traceback|rror:|SHEET|FILM|LAWN|MEADOW' out/film/$n-$$.log | tail -12 | cut -c1-300; rm -f out/film/$n-$$.log"
+     mkdir -p out/film/$n; again rsync -rt -e "$T" --include '*/' --include 'test-*' --include 'look-*' --include 'strip-*' --include 'cards.json' --include 'hand.json' --exclude '*' "$H:$R/out/film/$n/" out/film/$n/; again rsync -t -e "$T" "$H:$R/out/film/$n-*.jpg" "$H:$R/out/film/$n-*.mp4" out/film/ 2>/dev/null; ls -t out/film/$n-*.jpg | head -1;;
+esac

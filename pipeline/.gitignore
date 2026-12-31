@@ -1,0 +1,23 @@
+# made by the scripts or fetched, never part of the project
+__pycache__/
+node_modules/
+build/
+assets/
+recordings/
+drafts/
+renders/
+cards.json
+.DS_Store
+blender/out/
+blender/cache/
+blender/keep/
+blender/hdri/*.hdr
+blender/tex/box/
+blender/tex/platform/
+blender/tex/towel/
+blender/tex/hand/
+blender/tex/cut/
+blender/.queue/
+blender/.slot*.lock
+blender/.optix/
+blender/.lanes/

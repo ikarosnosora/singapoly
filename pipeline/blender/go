@@ -1,0 +1,35 @@
+#!/bin/bash
+# ./go models/<id>.py [quick]   quick = two small views only
+cd "$(dirname "$0")"; id=$(basename "$1" .py); set -o pipefail; nice -n 5 "${PYTHON:-python}" - "$id" "${2:-}" <<'PY' 2>&1 | grep --line-buffered -vE "^[0-9:.]+ +(render|blend|cycles|bke|wm|color)|^Fra:|^Saved" 
+import sys, os, importlib, fcntl, subprocess, time
+def slot(n=3):      # first come, first served: at most three Blender processes at once, and none may start while memory is short
+    os.makedirs('.queue', exist_ok=True); me = f'{time.time():.3f}-{os.getpid()}'; open(f'.queue/{me}', 'w').close(); t0 = time.time()
+    def alive(p):
+        try: os.kill(int(p), 0); return True
+        except ProcessLookupError: return False
+        except (PermissionError, ValueError): return True
+    try:
+        while True:
+            line = sorted(os.listdir('.queue'), key=lambda x: float(x.split('-')[0])); gone = [x for x in line if not alive(x.split('-')[1])]
+            for x in gone:
+                try: os.remove(f'.queue/{x}')
+                except FileNotFoundError: pass
+            line = [x for x in line if x not in gone]
+            if line and line[0] == me and int(subprocess.run(['sysctl', '-n', 'kern.memorystatus_level'], capture_output=True, text=True).stdout or 100) > 28:
+                for i in range(n):
+                    f = open(f'.slot{i}.lock', 'w')
+                    try: fcntl.flock(f, fcntl.LOCK_EX | fcntl.LOCK_NB); return f
+                    except OSError: f.close()
+            if os.getppid() == 1: sys.exit('nobody is waiting for this render any more')
+            time.sleep(1.5)
+    finally:
+        try: os.remove(f'.queue/{me}')
+        except FileNotFoundError: pass
+_slot = slot(); sys.path[:0] = [os.getcwd(), os.path.join(os.getcwd(), 'models')]; import kit
+id, q = sys.argv[1], sys.argv[2]; m = importlib.import_module(id); cfg = dict(getattr(m, 'REVIEW', {}))
+if q: cfg.update(views=cfg.get('views', ((-35, 22),))[:1], close=cfg.get('close', None) and cfg['close'][:1], res=(720, 540), samples=24, night=False)
+fs = kit.review(id, m.build, **cfg); from PIL import Image
+ims = [Image.open(os.path.join(kit.OUT, f)).convert('RGB') for f in fs]; w, h = ims[0].size; c = min(3, len(ims)); s = Image.new('RGB', (c * w, (len(ims) + c - 1) // c * h))
+for i, im in enumerate(ims): s.paste(im, (i % c * w, i // c * h))
+s.save(os.path.join(kit.OUT, f'{id}-sheet.jpg'), quality=90); print('SHEET', os.path.join(kit.OUT, f'{id}-sheet.jpg'))
+PY

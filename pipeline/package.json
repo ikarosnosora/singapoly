@@ -1,0 +1,14 @@
+{
+  "name": "singapoly-pipeline",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "setup": "mkdir -p assets/lib && cp node_modules/gsap/dist/gsap.min.js assets/lib/",
+    "check": "npx --yes hyperframes@0.10.79 check",
+    "preview": "npx --yes hyperframes@0.10.79 preview",
+    "render": "npx --yes hyperframes@0.10.79 render --fps 60 --quality delivery"
+  },
+  "dependencies": {
+    "gsap": "3.15.0"
+  }
+}

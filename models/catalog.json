@@ -1,0 +1,8814 @@
+{
+ "unit": "board units, y up, front to +z, not metres",
+ "groups": [
+  {
+   "id": "pieces",
+   "zh": "核心棋子与桌游",
+   "en": "Pieces and table things"
+  },
+  {
+   "id": "landmarks",
+   "zh": "地标建筑",
+   "en": "Landmarks"
+  },
+  {
+   "id": "street",
+   "zh": "城市与街头",
+   "en": "City and street"
+  },
+  {
+   "id": "plants",
+   "zh": "植物与自然",
+   "en": "Plants"
+  },
+  {
+   "id": "transport",
+   "zh": "交通工具",
+   "en": "Transport"
+  },
+  {
+   "id": "animals",
+   "zh": "动物",
+   "en": "Animals"
+  },
+  {
+   "id": "food",
+   "zh": "新加坡美食",
+   "en": "Food"
+  },
+  {
+   "id": "scenes",
+   "zh": "场景与其他",
+   "en": "Scenes and other things"
+  }
+ ],
+ "models": [
+  {
+   "id": "shoe",
+   "zh": "跑鞋",
+   "en": "Running shoe",
+   "group": "pieces",
+   "file": "glb/shoe.glb",
+   "preview": "previews/shoe.jpg",
+   "script": "pipeline/blender/models/pieces.py",
+   "light": {
+    "triangles": 23768,
+    "size": [
+     0.62,
+     0.851,
+     1.096
+    ],
+    "pictures": [
+     {
+      "name": "shoe_orm",
+      "size": [
+       512,
+       512
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "shoe_color",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "shoe_normal",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [],
+    "bytes": 1331472
+   },
+   "full": {
+    "triangles": 116845,
+    "size": [
+     0.62,
+     0.851,
+     1.096
+    ],
+    "pictures": [
+     {
+      "name": "shoe_orm",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "shoe_color",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "shoe_normal",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [],
+    "bytes": 6498516
+   }
+  },
+  {
+   "id": "shoe_pair",
+   "zh": "一双跑鞋",
+   "en": "Pair of running shoes",
+   "group": "pieces",
+   "file": "glb/shoe_pair.glb",
+   "preview": "previews/shoe_pair.jpg",
+   "script": "pipeline/blender/models/pieces.py",
+   "light": {
+    "triangles": 39864,
+    "size": [
+     1.069,
+     0.587,
+     1.19
+    ],
+    "pictures": [
+     {
+      "name": "shoe_pair_orm",
+      "size": [
+       512,
+       512
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "shoe_pair_color",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "shoe_pair_normal",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [],
+    "bytes": 1499124
+   },
+   "full": {
+    "triangles": 205289,
+    "size": [
+     1.069,
+     0.585,
+     1.19
+    ],
+    "pictures": [
+     {
+      "name": "shoe_pair_orm",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "shoe_pair_color",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "shoe_pair_normal",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [],
+    "bytes": 10283880
+   }
+  },
+  {
+   "id": "backpack",
+   "zh": "牛仔布背包",
+   "en": "Denim backpack",
+   "group": "pieces",
+   "file": "glb/backpack.glb",
+   "preview": "previews/backpack.jpg",
+   "script": "pipeline/blender/models/pieces.py",
+   "light": {
+    "triangles": 23896,
+    "size": [
+     0.82,
+     0.841,
+     0.702
+    ],
+    "pictures": [
+     {
+      "name": "backpack_orm",
+      "size": [
+       512,
+       512
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "backpack_color",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "backpack_normal",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [],
+    "bytes": 960680
+   },
+   "full": {
+    "triangles": 150245,
+    "size": [
+     0.82,
+     0.842,
+     0.702
+    ],
+    "pictures": [
+     {
+      "name": "backpack_orm",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "backpack_color",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "backpack_normal",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [],
+    "bytes": 9502736
+   }
+  },
+  {
+   "id": "durian",
+   "zh": "榴莲",
+   "en": "Durian",
+   "group": "pieces",
+   "file": "glb/durian.glb",
+   "preview": "previews/durian.jpg",
+   "script": "pipeline/blender/models/durian.py",
+   "light": {
+    "triangles": 23480,
+    "size": [
+     0.65,
+     0.854,
+     0.644
+    ],
+    "pictures": [
+     {
+      "name": "durian_orm",
+      "size": [
+       512,
+       512
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "durian_color",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "durian_normal",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [],
+    "bytes": 1041888
+   },
+   "full": {
+    "triangles": 328795,
+    "size": [
+     0.65,
+     0.854,
+     0.644
+    ],
+    "pictures": [
+     {
+      "name": "durian_orm",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "durian_color",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "durian_normal",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [],
+    "bytes": 14882808
+   }
+  },
+  {
+   "id": "die",
+   "zh": "骰子",
+   "en": "Die",
+   "group": "pieces",
+   "file": "glb/die.glb",
+   "preview": "previews/die.jpg",
+   "script": "pipeline/blender/models/dice.py",
+   "light": {
+    "triangles": 4460,
+    "size": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "pictures": [
+     {
+      "name": "die_orm",
+      "size": [
+       256,
+       256
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "die_color",
+      "size": [
+       512,
+       512
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "die_normal",
+      "size": [
+       256,
+       256
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [
+     "KHR_materials_clearcoat",
+     "KHR_materials_specular"
+    ],
+    "bytes": 238028
+   },
+   "full": {
+    "triangles": 76368,
+    "size": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "pictures": [
+     {
+      "name": "die_opaque_swatch_color",
+      "size": [
+       16,
+       8
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "die_opaque_swatch_orm",
+      "size": [
+       16,
+       8
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [
+     "KHR_materials_clearcoat",
+     "KHR_materials_specular"
+    ],
+    "bytes": 2151148
+   }
+  },
+  {
+   "id": "duck",
+   "zh": "小黄鸭",
+   "en": "Rubber duck",
+   "group": "pieces",
+   "file": "glb/duck.glb",
+   "preview": "previews/duck.jpg",
+   "script": "pipeline/blender/models/duck.py",
+   "light": {
+    "triangles": 11858,
+    "size": [
+     1.463,
+     1.864,
+     2.257
+    ],
+    "pictures": [
+     {
+      "name": "duck_orm",
+      "size": [
+       256,
+       256
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "duck_color",
+      "size": [
+       512,
+       512
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "duck_normal",
+      "size": [
+       256,
+       256
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "duck_glow",
+      "size": [
+       256,
+       256
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "dew_swatch_reflection",
+      "size": [
+       2,
+       1
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [
+     "KHR_materials_clearcoat",
+     "KHR_materials_emissive_strength"
+    ],
+    "bytes": 322364
+   },
+   "full": {
+    "triangles": 261078,
+    "size": [
+     1.463,
+     1.864,
+     2.258
+    ],
+    "pictures": [
+     {
+      "name": "duck_orm",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "duck_color",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "duck_normal",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "dew_swatch_reflection",
+      "size": [
+       2,
+       1
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "duck_night",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [
+     "KHR_materials_clearcoat",
+     "KHR_materials_emissive_strength"
+    ],
+    "bytes": 8322512
+   }
+  },
+  {
+   "id": "gel_pack",
+   "zh": "能量胶",
+   "en": "Energy gel",
+   "group": "pieces",
+   "file": "glb/gel_pack.glb",
+   "preview": "previews/gel_pack.jpg",
+   "script": "pipeline/blender/models/gel.py",
+   "light": {
+    "triangles": 39997,
+    "size": [
+     1.001,
+     2.604,
+     0.514
+    ],
+    "pictures": [
+     {
+      "name": "back",
+      "size": [
+       395,
+       1024
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "front",
+      "size": [
+       395,
+       1024
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "front-metal",
+      "size": [
+       197,
+       512
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [
+     "KHR_materials_clearcoat",
+     "KHR_materials_specular"
+    ],
+    "bytes": 1462932
+   },
+   "full": {
+    "triangles": 450416,
+    "size": [
+     1.001,
+     2.604,
+     0.515
+    ],
+    "pictures": [
+     {
+      "name": "back",
+      "size": [
+       789,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "front",
+      "size": [
+       789,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "front-metal",
+      "size": [
+       789,
+       2048
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [
+     "KHR_materials_clearcoat",
+     "KHR_materials_specular"
+    ],
+    "bytes": 14825268
+   }
+  },
+  {
+   "id": "tissue",
+   "zh": "纸巾包",
+   "en": "Pack of tissues",
+   "group": "pieces",
+   "file": "glb/tissue.glb",
+   "preview": "previews/tissue.jpg",
+   "script": "pipeline/blender/models/street_things.py",
+   "light": {
+    "triangles": 11240,
+    "size": [
+     0.3,
+     0.09,
+     0.21
+    ],
+    "pictures": [
+     {
+      "name": "tissue_wraps",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [],
+    "bytes": 460756
+   },
+   "full": {
+    "triangles": 11240,
+    "size": [
+     0.3,
+     0.09,
+     0.21
+    ],
+    "pictures": [
+     {
+      "name": "tissue_wraps",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [],
+    "bytes": 1228676
+   }
+  },
+  {
+   "id": "merlion",
+   "zh": "鱼尾狮",
+   "en": "Merlion",
+   "group": "landmarks",
+   "file": "glb/merlion.glb",
+   "preview": "previews/merlion.jpg",
+   "script": "pipeline/blender/models/merlion.py",
+   "light": {
+    "triangles": 39274,
+    "size": [
+     0.912,
+     2.001,
+     1.135
+    ],
+    "pictures": [
+     {
+      "name": "merlion_orm",
+      "size": [
+       512,
+       512
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "merlion_color",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "merlion_normal",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "merlion_glow",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [
+     "KHR_materials_emissive_strength"
+    ],
+    "bytes": 2053148
+   },
+   "full": {
+    "triangles": 418444,
+    "size": [
+     0.912,
+     2.002,
+     1.135
+    ],
+    "pictures": [
+     {
+      "name": "merlion_orm",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "merlion_color",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "merlion_normal",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "merlion_glow",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [
+     "KHR_materials_emissive_strength"
+    ],
+    "bytes": 19432008
+   }
+  },
+  {
+   "id": "mbs",
+   "zh": "滨海湾金沙",
+   "en": "Marina Bay Sands",
+   "group": "landmarks",
+   "file": "glb/mbs.glb",
+   "preview": "previews/mbs.jpg",
+   "script": "pipeline/blender/models/mbs.py",
+   "light": {
+    "triangles": 39903,
+    "size": [
+     3.764,
+     3.456,
+     1.687
+    ],
+    "pictures": [
+     {
+      "name": "mbs_orm",
+      "size": [
+       512,
+       512
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "mbs_color",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "mbs_normal",
+      "size": [
+       768,
+       768
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "mbs_glow",
+      "size": [
+       768,
+       768
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [
+     "KHR_materials_emissive_strength"
+    ],
+    "bytes": 2090516
+   },
+   "full": {
+    "triangles": 447039,
+    "size": [
+     3.778,
+     3.457,
+     1.672
+    ],
+    "pictures": [
+     {
+      "name": "mbs_orm",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "mbs_color",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "mbs_normal",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "mbs_glow",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [
+     "KHR_materials_emissive_strength"
+    ],
+    "bytes": 22594712
+   }
+  },
+  {
+   "id": "artscience",
+   "zh": "艺术科学博物馆",
+   "en": "ArtScience Museum",
+   "group": "landmarks",
+   "file": "glb/artscience.glb",
+   "preview": "previews/artscience.jpg",
+   "script": "pipeline/blender/models/artscience.py",
+   "light": {
+    "triangles": 36700,
+    "size": [
+     4.669,
+     2.226,
+     4.26
+    ],
+    "pictures": [
+     {
+      "name": "artscience_orm",
+      "size": [
+       512,
+       512
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "artscience_color",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "artscience_glow",
+      "size": [
+       512,
+       512
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [
+     "KHR_materials_emissive_strength"
+    ],
+    "bytes": 1075288
+   },
+   "full": {
+    "triangles": 263059,
+    "size": [
+     4.669,
+     2.224,
+     4.26
+    ],
+    "pictures": [
+     {
+      "name": "artscience_orm",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "artscience_color",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "artscience_normal",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "artscience_glow",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [
+     "KHR_materials_clearcoat",
+     "KHR_materials_emissive_strength"
+    ],
+    "bytes": 13824956
+   }
+  },
+  {
+   "id": "flyer",
+   "zh": "新加坡摩天观景轮",
+   "en": "Singapore Flyer",
+   "group": "landmarks",
+   "file": "glb/flyer.glb",
+   "preview": "previews/flyer.jpg",
+   "script": "pipeline/blender/models/flyer.py",
+   "light": {
+    "triangles": 39952,
+    "size": [
+     3.172,
+     3.544,
+     1.839
+    ],
+    "pictures": [
+     {
+      "name": "flyer_orm",
+      "size": [
+       512,
+       512
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "flyer_color",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "flyer_normal",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "flyer_glow",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [
+     "KHR_materials_emissive_strength"
+    ],
+    "bytes": 1610464
+   },
+   "full": {
+    "triangles": 604913,
+    "size": [
+     3.175,
+     3.55,
+     1.84
+    ],
+    "pictures": [
+     {
+      "name": "flyer_orm",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "flyer_color",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "flyer_normal",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "flyer_glow",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [
+     "KHR_materials_emissive_strength"
+    ],
+    "bytes": 10187124
+   }
+  },
+  {
+   "id": "esplanade",
+   "zh": "滨海艺术中心",
+   "en": "Esplanade",
+   "group": "landmarks",
+   "file": "glb/esplanade.glb",
+   "preview": "previews/esplanade.jpg",
+   "script": "pipeline/blender/models/esplanade.py",
+   "light": {
+    "triangles": 38056,
+    "size": [
+     2.508,
+     0.776,
+     1.567
+    ],
+    "pictures": [
+     {
+      "name": "esplanade_orm",
+      "size": [
+       512,
+       512
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "esplanade_color",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "esplanade_glow",
+      "size": [
+       512,
+       512
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [
+     "KHR_materials_emissive_strength"
+    ],
+    "bytes": 2584528
+   },
+   "full": {
+    "triangles": 527245,
+    "size": [
+     2.507,
+     0.777,
+     1.566
+    ],
+    "pictures": [
+     {
+      "name": "esplanade_orm",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "esplanade_color",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "esplanade_normal",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "esplanade_glow",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [
+     "KHR_materials_emissive_strength"
+    ],
+    "bytes": 28630880
+   }
+  },
+  {
+   "id": "gardens",
+   "zh": "滨海湾花园",
+   "en": "Gardens by the Bay",
+   "group": "landmarks",
+   "file": "glb/gardens.glb",
+   "preview": "previews/gardens.jpg",
+   "script": "pipeline/blender/models/gardens.py",
+   "light": {
+    "triangles": 39902,
+    "size": [
+     3.479,
+     1.893,
+     2.27
+    ],
+    "pictures": [
+     {
+      "name": "gardens_orm",
+      "size": [
+       512,
+       512
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "gardens_color",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "gardens_normal",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "gardens_glow",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [
+     "KHR_materials_emissive_strength"
+    ],
+    "bytes": 1883412
+   },
+   "full": {
+    "triangles": 1200919,
+    "size": [
+     3.458,
+     1.893,
+     2.278
+    ],
+    "pictures": [
+     {
+      "name": "gardens_orm",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "gardens_color",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "gardens_normal",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "gardens_glow",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "fall_glow",
+      "size": [
+       8,
+       4
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "grove_rods",
+      "size": [
+       16,
+       16
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "hill_glow",
+      "size": [
+       16,
+       16
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [
+     "KHR_materials_emissive_strength"
+    ],
+    "bytes": 30500092
+   }
+  },
+  {
+   "id": "helix",
+   "zh": "双螺旋桥",
+   "en": "Helix Bridge",
+   "group": "landmarks",
+   "file": "glb/helix.glb",
+   "preview": "previews/helix.jpg",
+   "script": "pipeline/blender/models/helix.py",
+   "light": {
+    "triangles": 14468,
+    "size": [
+     2.659,
+     0.473,
+     0.649
+    ],
+    "pictures": [
+     {
+      "name": "helix_orm",
+      "size": [
+       512,
+       512
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "helix_color",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "helix_normal",
+      "size": [
+       512,
+       512
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "helix_glow",
+      "size": [
+       512,
+       512
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [
+     "KHR_materials_emissive_strength"
+    ],
+    "bytes": 792288
+   },
+   "full": {
+    "triangles": 301292,
+    "size": [
+     2.661,
+     0.48,
+     0.649
+    ],
+    "pictures": [
+     {
+      "name": "helix_color",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "helix_orm",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "helix_glow",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [],
+    "bytes": 14099128
+   }
+  },
+  {
+   "id": "fullerton",
+   "zh": "富丽敦酒店",
+   "en": "Fullerton Hotel",
+   "group": "landmarks",
+   "file": "glb/fullerton.glb",
+   "preview": "previews/fullerton.jpg",
+   "script": "pipeline/blender/models/fullerton.py",
+   "light": {
+    "triangles": 14646,
+    "size": [
+     1.93,
+     0.854,
+     1.124
+    ],
+    "pictures": [
+     {
+      "name": "fullerton_orm",
+      "size": [
+       512,
+       512
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "fullerton_color",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "fullerton_normal",
+      "size": [
+       256,
+       256
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "fullerton_glow",
+      "size": [
+       512,
+       512
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [
+     "KHR_materials_emissive_strength"
+    ],
+    "bytes": 982804
+   },
+   "full": {
+    "triangles": 269756,
+    "size": [
+     1.93,
+     0.854,
+     1.124
+    ],
+    "pictures": [
+     {
+      "name": "fullerton_color",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "fullerton_orm",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "fullerton_glow",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [],
+    "bytes": 14448996
+   }
+  },
+  {
+   "id": "cbd",
+   "zh": "金融区高楼",
+   "en": "Financial district",
+   "group": "landmarks",
+   "file": "glb/cbd.glb",
+   "preview": "previews/cbd.jpg",
+   "script": "pipeline/blender/models/cbd.py",
+   "light": {
+    "triangles": 39781,
+    "size": [
+     2.66,
+     3.57,
+     2.02
+    ],
+    "pictures": [
+     {
+      "name": "cbd_orm",
+      "size": [
+       512,
+       512
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "cbd_color",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "cbd_glow",
+      "size": [
+       512,
+       512
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [
+     "KHR_materials_emissive_strength"
+    ],
+    "bytes": 2027276
+   },
+   "full": {
+    "triangles": 466154,
+    "size": [
+     2.66,
+     3.57,
+     2.02
+    ],
+    "pictures": [
+     {
+      "name": "cbd_orm",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "cbd_color",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "cbd_normal",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "cbd_glow",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [
+     "KHR_materials_emissive_strength"
+    ],
+    "bytes": 34420396
+   }
+  },
+  {
+   "id": "laupasat",
+   "zh": "老巴刹",
+   "en": "Lau Pa Sat",
+   "group": "landmarks",
+   "file": "glb/laupasat.glb",
+   "preview": "previews/laupasat.jpg",
+   "script": "pipeline/blender/models/laupasat.py",
+   "light": {
+    "triangles": 45000,
+    "size": [
+     1.262,
+     0.952,
+     1.262
+    ],
+    "pictures": [
+     {
+      "name": "laupasat_color",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "laupasat_orm",
+      "size": [
+       512,
+       512
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "laupasat_glow",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [],
+    "bytes": 3663404
+   },
+   "full": {
+    "triangles": 297296,
+    "size": [
+     1.263,
+     0.952,
+     1.263
+    ],
+    "pictures": [
+     {
+      "name": "laupasat_color",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "laupasat_orm",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "laupasat_glow",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [],
+    "bytes": 16345164
+   }
+  },
+  {
+   "id": "chinatown",
+   "zh": "牛车水",
+   "en": "Chinatown",
+   "group": "landmarks",
+   "file": "glb/chinatown.glb",
+   "preview": "previews/chinatown.jpg",
+   "script": "pipeline/blender/models/chinatown.py",
+   "light": {
+    "triangles": 39282,
+    "size": [
+     3.4,
+     1.318,
+     2.56
+    ],
+    "pictures": [
+     {
+      "name": "chinatown_orm",
+      "size": [
+       512,
+       512
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "chinatown_color",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "chinatown_glow",
+      "size": [
+       512,
+       512
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [
+     "KHR_materials_emissive_strength"
+    ],
+    "bytes": 1698032
+   },
+   "full": {
+    "triangles": 440520,
+    "size": [
+     3.4,
+     1.318,
+     2.565
+    ],
+    "pictures": [
+     {
+      "name": "chinatown_orm",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "chinatown_color",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "chinatown_normal",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "chinatown_glow",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [
+     "KHR_materials_emissive_strength"
+    ],
+    "bytes": 20698636
+   }
+  },
+  {
+   "id": "temple",
+   "zh": "佛牙寺",
+   "en": "Buddha Tooth Relic Temple",
+   "group": "landmarks",
+   "file": "glb/temple.glb",
+   "preview": "previews/temple.jpg",
+   "script": "pipeline/blender/models/temple.py",
+   "light": {
+    "triangles": 35814,
+    "size": [
+     1.427,
+     1.7,
+     1.304
+    ],
+    "pictures": [
+     {
+      "name": "temple_orm",
+      "size": [
+       512,
+       512
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "temple_color",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "temple_glow",
+      "size": [
+       512,
+       512
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [
+     "KHR_materials_emissive_strength"
+    ],
+    "bytes": 1997268
+   },
+   "full": {
+    "triangles": 319950,
+    "size": [
+     1.428,
+     1.7,
+     1.304
+    ],
+    "pictures": [
+     {
+      "name": "temple_orm",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "temple_color",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "temple_normal",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "temple_glow",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [
+     "KHR_materials_emissive_strength"
+    ],
+    "bytes": 20456508
+   }
+  },
+  {
+   "id": "mosque",
+   "zh": "苏丹回教堂",
+   "en": "Sultan Mosque",
+   "group": "landmarks",
+   "file": "glb/mosque.glb",
+   "preview": "previews/mosque.jpg",
+   "script": "pipeline/blender/models/mosque.py",
+   "light": {
+    "triangles": 40000,
+    "size": [
+     1.32,
+     1.385,
+     1.128
+    ],
+    "pictures": [
+     {
+      "name": "mosque_orm",
+      "size": [
+       512,
+       512
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "mosque_color",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "mosque_normal",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "mosque_glow",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [
+     "KHR_materials_emissive_strength"
+    ],
+    "bytes": 2350484
+   },
+   "full": {
+    "triangles": 368522,
+    "size": [
+     1.32,
+     1.385,
+     1.128
+    ],
+    "pictures": [
+     {
+      "name": "mosque_glaze",
+      "size": [
+       64,
+       128
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "mosque_pigment",
+      "size": [
+       64,
+       128
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "mosque_luster",
+      "size": [
+       64,
+       128
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "mosque_light",
+      "size": [
+       64,
+       128
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "mosque_orm",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "mosque_color",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "mosque_normal",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "gallery_reflections",
+      "size": [
+       64,
+       1
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [
+     "KHR_materials_clearcoat",
+     "KHR_materials_emissive_strength"
+    ],
+    "bytes": 16411772
+   }
+  },
+  {
+   "id": "ion",
+   "zh": "ION 乌节",
+   "en": "ION Orchard",
+   "group": "landmarks",
+   "file": "glb/ion.glb",
+   "preview": "previews/ion.jpg",
+   "script": "pipeline/blender/models/ion.py",
+   "light": {
+    "triangles": 39523,
+    "size": [
+     1.9,
+     2.623,
+     1.4
+    ],
+    "pictures": [
+     {
+      "name": "steel_weave",
+      "size": [
+       64,
+       64
+      ],
+      "type": "png"
+     },
+     {
+      "name": "media_wall",
+      "size": [
+       64,
+       64
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "ion_orm",
+      "size": [
+       512,
+       512
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "ion_color",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "ion_glow",
+      "size": [
+       512,
+       512
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [
+     "KHR_materials_emissive_strength"
+    ],
+    "bytes": 1657176
+   },
+   "full": {
+    "triangles": 508593,
+    "size": [
+     1.9,
+     2.623,
+     1.403
+    ],
+    "pictures": [
+     {
+      "name": "ion_glaze",
+      "size": [
+       64,
+       128
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "ion_pigment",
+      "size": [
+       64,
+       128
+      ],
+      "type": "png"
+     },
+     {
+      "name": "ion_luster",
+      "size": [
+       64,
+       128
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "ion_light",
+      "size": [
+       64,
+       128
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "media_wall",
+      "size": [
+       128,
+       64
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "ion_orm",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "ion_color",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "ion_normal",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "ion_glow",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [
+     "KHR_materials_clearcoat",
+     "KHR_materials_emissive_strength"
+    ],
+    "bytes": 20694796
+   }
+  },
+  {
+   "id": "tangs",
+   "zh": "诗家董",
+   "en": "Tangs",
+   "group": "landmarks",
+   "file": "glb/tangs.glb",
+   "preview": "previews/tangs.jpg",
+   "script": "pipeline/blender/models/tangs.py",
+   "light": {
+    "triangles": 38540,
+    "size": [
+     1.199,
+     2.007,
+     1.141
+    ],
+    "pictures": [
+     {
+      "name": "tangs_swatch_color",
+      "size": [
+       304,
+       8
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "tangs_swatch_orm",
+      "size": [
+       304,
+       8
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [],
+    "bytes": 4281372
+   },
+   "full": {
+    "triangles": 333474,
+    "size": [
+     1.203,
+     2.012,
+     1.147
+    ],
+    "pictures": [
+     {
+      "name": "tangs_glaze",
+      "size": [
+       64,
+       128
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "tangs_pigment",
+      "size": [
+       64,
+       128
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "tangs_luster",
+      "size": [
+       64,
+       128
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "tangs_light",
+      "size": [
+       64,
+       128
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "media_wall",
+      "size": [
+       128,
+       64
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "tangs_orm",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "tangs_color",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "tangs_normal",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "tangs_glow",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [
+     "KHR_materials_clearcoat",
+     "KHR_materials_emissive_strength"
+    ],
+    "bytes": 18241916
+   }
+  },
+  {
+   "id": "orchard",
+   "zh": "乌节路",
+   "en": "Orchard Road",
+   "group": "landmarks",
+   "file": "glb/orchard.glb",
+   "preview": "previews/orchard.jpg",
+   "script": "pipeline/blender/models/orchard.py",
+   "light": {
+    "triangles": 69991,
+    "size": [
+     3.6,
+     0.772,
+     1.3
+    ],
+    "pictures": [
+     {
+      "name": "film_trim_color",
+      "size": [
+       256,
+       256
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "film_trim_orm",
+      "size": [
+       256,
+       256
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "film_trim_glow",
+      "size": [
+       256,
+       256
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "orchard_orm",
+      "size": [
+       512,
+       512
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "orchard_color",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "orchard_normal",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "orchard_glow",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [
+     "KHR_materials_emissive_strength"
+    ],
+    "bytes": 3040392
+   },
+   "full": {
+    "triangles": 632122,
+    "size": [
+     3.6,
+     0.774,
+     1.3
+    ],
+    "pictures": [
+     {
+      "name": "film_trim_color",
+      "size": [
+       256,
+       256
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "film_trim_orm",
+      "size": [
+       256,
+       256
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "film_trim_glow",
+      "size": [
+       256,
+       256
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "orchard_orm",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "orchard_color",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "orchard_normal",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "orchard_glow",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [
+     "KHR_materials_emissive_strength"
+    ],
+    "bytes": 26414276
+   }
+  },
+  {
+   "id": "airport",
+   "zh": "樟宜机场与星耀",
+   "en": "Changi Airport and Jewel",
+   "group": "landmarks",
+   "file": "glb/airport.glb",
+   "preview": "previews/airport.jpg",
+   "script": "pipeline/blender/models/airport.py",
+   "light": {
+    "triangles": 39294,
+    "size": [
+     3.16,
+     1.713,
+     2.1
+    ],
+    "pictures": [
+     {
+      "name": "jewel_diagrid",
+      "size": [
+       128,
+       128
+      ],
+      "type": "png"
+     },
+     {
+      "name": "jewel_finish",
+      "size": [
+       256,
+       128
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "jewel_lamps",
+      "size": [
+       256,
+       128
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "airport_orm",
+      "size": [
+       512,
+       512
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "airport_color",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "airport_normal",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "airport_glow",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [
+     "KHR_materials_emissive_strength"
+    ],
+    "bytes": 2133440
+   },
+   "full": {
+    "triangles": 621499,
+    "size": [
+     3.16,
+     1.713,
+     2.1
+    ],
+    "pictures": [
+     {
+      "name": "jewel_leaves",
+      "size": [
+       128,
+       64
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "airport_orm",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "airport_color",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "airport_normal",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "airport_glow",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [
+     "KHR_materials_emissive_strength"
+    ],
+    "bytes": 33368212
+   }
+  },
+  {
+   "id": "jewel_inside",
+   "zh": "星耀樟宜内部",
+   "en": "Inside Jewel",
+   "group": "landmarks",
+   "file": "glb/jewel_inside.glb",
+   "preview": "previews/jewel_inside.jpg",
+   "script": "pipeline/blender/models/jewel_inside.py",
+   "light": {
+    "triangles": 120213,
+    "size": [
+     0.953,
+     0.474,
+     0.803
+    ],
+    "pictures": [
+     {
+      "name": "jewel_inside_orm",
+      "size": [
+       512,
+       512
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "jewel_inside_color",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "jewel_inside_normal",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [
+     "KHR_materials_clearcoat"
+    ],
+    "bytes": 4209316
+   },
+   "full": {
+    "triangles": 642441,
+    "size": [
+     0.953,
+     0.474,
+     0.803
+    ],
+    "pictures": [
+     {
+      "name": "jewel_inside_orm",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "jewel_inside_color",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "jewel_inside_normal",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [
+     "KHR_materials_clearcoat"
+    ],
+    "bytes": 19859016
+   }
+  },
+  {
+   "id": "stadium",
+   "zh": "国家体育场",
+   "en": "National Stadium",
+   "group": "landmarks",
+   "file": "glb/stadium.glb",
+   "preview": "previews/stadium.jpg",
+   "script": "pipeline/blender/models/stadium.py",
+   "light": {
+    "triangles": 36728,
+    "size": [
+     3.01,
+     1.004,
+     3.01
+    ],
+    "pictures": [
+     {
+      "name": "stadium_orm",
+      "size": [
+       512,
+       512
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "stadium_color",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "stadium_normal",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "stadium_glow",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [
+     "KHR_materials_emissive_strength"
+    ],
+    "bytes": 1866168
+   },
+   "full": {
+    "triangles": 684677,
+    "size": [
+     3.01,
+     1.002,
+     3.01
+    ],
+    "pictures": [
+     {
+      "name": "stadium_orm",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "stadium_color",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "stadium_normal",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "hall_light",
+      "size": [
+       32,
+       16
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "stadium_glow",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [
+     "KHR_materials_emissive_strength"
+    ],
+    "bytes": 46811748
+   }
+  },
+  {
+   "id": "botanic",
+   "zh": "植物园",
+   "en": "Botanic Gardens",
+   "group": "landmarks",
+   "file": "glb/botanic.glb",
+   "preview": "previews/botanic.jpg",
+   "script": "pipeline/blender/models/botanic.py",
+   "light": {
+    "triangles": 80034,
+    "size": [
+     2.144,
+     0.733,
+     1.773
+    ],
+    "pictures": [
+     {
+      "name": "botanic_pigments_color",
+      "size": [
+       256,
+       256
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "botanic_pigments_orm",
+      "size": [
+       256,
+       256
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "botanic_pigments_glow",
+      "size": [
+       256,
+       256
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "botanic_orm",
+      "size": [
+       512,
+       512
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "botanic_color",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "botanic_normal",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "botanic_glow",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [
+     "KHR_materials_emissive_strength"
+    ],
+    "bytes": 4457868
+   },
+   "full": {
+    "triangles": 1506218,
+    "size": [
+     2.146,
+     0.733,
+     1.775
+    ],
+    "pictures": [
+     {
+      "name": "botanic_pigments_color",
+      "size": [
+       256,
+       256
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "botanic_pigments_orm",
+      "size": [
+       256,
+       256
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "botanic_pigments_glow",
+      "size": [
+       256,
+       256
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "botanic_orm",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "botanic_color",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "botanic_normal",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "botanic_glow",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [
+     "KHR_materials_emissive_strength"
+    ],
+    "bytes": 74252752
+   }
+  },
+  {
+   "id": "sentosa",
+   "zh": "圣淘沙海滩",
+   "en": "Sentosa beach",
+   "group": "landmarks",
+   "file": "glb/sentosa.glb",
+   "preview": "previews/sentosa.jpg",
+   "script": "pipeline/blender/models/sentosa.py",
+   "light": {
+    "triangles": 66346,
+    "size": [
+     3.792,
+     0.803,
+     2.141
+    ],
+    "pictures": [
+     {
+      "name": "sentosa_pigments_color",
+      "size": [
+       256,
+       256
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "sentosa_pigments_orm",
+      "size": [
+       256,
+       256
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "sentosa_pigments_glow",
+      "size": [
+       256,
+       256
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "sand_shore",
+      "size": [
+       1024,
+       512
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "sand_orm",
+      "size": [
+       512,
+       256
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "sand_pools",
+      "size": [
+       512,
+       256
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "sentosa_orm",
+      "size": [
+       512,
+       512
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "sentosa_color",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "sentosa_normal",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "sentosa_glow",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [
+     "KHR_materials_emissive_strength"
+    ],
+    "bytes": 3322664
+   },
+   "full": {
+    "triangles": 1169828,
+    "size": [
+     3.793,
+     0.804,
+     2.145
+    ],
+    "pictures": [
+     {
+      "name": "sentosa_pigments_color",
+      "size": [
+       256,
+       256
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "sentosa_pigments_orm",
+      "size": [
+       256,
+       256
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "sentosa_pigments_glow",
+      "size": [
+       256,
+       256
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "sand_shore",
+      "size": [
+       2048,
+       1024
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "sand_orm",
+      "size": [
+       512,
+       256
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "sand_pools",
+      "size": [
+       512,
+       256
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "sentosa_orm",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "sentosa_color",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "sentosa_normal",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "sentosa_glow",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [
+     "KHR_materials_emissive_strength"
+    ],
+    "bytes": 50434968
+   }
+  },
+  {
+   "id": "skyhelix",
+   "zh": "圣淘沙天空之环",
+   "en": "SkyHelix Sentosa",
+   "group": "landmarks",
+   "file": "glb/skyhelix.glb",
+   "preview": "previews/skyhelix.jpg",
+   "script": "pipeline/blender/models/skyhelix.py",
+   "light": {
+    "triangles": 45000,
+    "size": [
+     0.902,
+     1.897,
+     0.902
+    ],
+    "pictures": [
+     {
+      "name": "skyhelix_color",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "skyhelix_orm",
+      "size": [
+       512,
+       512
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "skyhelix_glow",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [],
+    "bytes": 2568840
+   },
+   "full": {
+    "triangles": 724584,
+    "size": [
+     0.902,
+     1.899,
+     0.902
+    ],
+    "pictures": [
+     {
+      "name": "skyhelix_color",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "skyhelix_orm",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "skyhelix_glow",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [],
+    "bytes": 31098568
+   }
+  },
+  {
+   "id": "skywalk",
+   "zh": "西乐索炮台空中步道",
+   "en": "Fort Siloso Skywalk",
+   "group": "landmarks",
+   "file": "glb/skywalk.glb",
+   "preview": "previews/skywalk.jpg",
+   "script": "pipeline/blender/models/skywalk.py",
+   "light": {
+    "triangles": 40040,
+    "size": [
+     1.747,
+     0.97,
+     0.712
+    ],
+    "pictures": [
+     {
+      "name": "skywalk_color",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "skywalk_orm",
+      "size": [
+       512,
+       512
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "skywalk_glow",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [],
+    "bytes": 2644300
+   },
+   "full": {
+    "triangles": 440460,
+    "size": [
+     1.748,
+     0.97,
+     0.715
+    ],
+    "pictures": [
+     {
+      "name": "skywalk_color",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "skywalk_orm",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "skywalk_glow",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [],
+    "bytes": 22446908
+   }
+  },
+  {
+   "id": "hawker",
+   "zh": "小贩中心",
+   "en": "Hawker centre",
+   "group": "landmarks",
+   "file": "glb/hawker.glb",
+   "preview": "previews/hawker.jpg",
+   "script": "pipeline/blender/models/hawker.py",
+   "light": {
+    "triangles": 53527,
+    "size": [
+     2.303,
+     1.123,
+     1.543
+    ],
+    "pictures": [
+     {
+      "name": "hawker_orm",
+      "size": [
+       512,
+       512
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "hawker_color",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "hawker_normal",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "hawker_glow",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [
+     "KHR_materials_emissive_strength"
+    ],
+    "bytes": 4158580
+   },
+   "full": {
+    "triangles": 372234,
+    "size": [
+     2.303,
+     1.126,
+     1.544
+    ],
+    "pictures": [
+     {
+      "name": "hawker_orm",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "hawker_color",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "hawker_normal",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "hawker_glow",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [
+     "KHR_materials_emissive_strength"
+    ],
+    "bytes": 24721232
+   }
+  },
+  {
+   "id": "hdb",
+   "zh": "组屋",
+   "en": "HDB flats",
+   "group": "landmarks",
+   "file": "glb/hdb.glb",
+   "preview": "previews/hdb.jpg",
+   "script": "pipeline/blender/models/hdb.py",
+   "light": {
+    "triangles": 39929,
+    "size": [
+     1.847,
+     1.768,
+     0.597
+    ],
+    "pictures": [
+     {
+      "name": "hdb_swatch_color",
+      "size": [
+       576,
+       8
+      ],
+      "type": "png"
+     },
+     {
+      "name": "hdb_swatch_orm",
+      "size": [
+       512,
+       7
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [],
+    "bytes": 4683812
+   },
+   "full": {
+    "triangles": 494551,
+    "size": [
+     1.85,
+     1.768,
+     0.6
+    ],
+    "pictures": [
+     {
+      "name": "hdb_color",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "png"
+     },
+     {
+      "name": "hdb_orm",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "hdb_glow",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [
+     "KHR_materials_emissive_strength"
+    ],
+    "bytes": 26832244
+   }
+  },
+  {
+   "id": "terraces",
+   "zh": "排屋（3 排）",
+   "en": "Terraced houses, 3",
+   "group": "street",
+   "file": "glb/terraces.glb",
+   "preview": "previews/terraces.jpg",
+   "script": "pipeline/blender/models/fabric.py",
+   "light": {
+    "triangles": 6416,
+    "size": [
+     3.192,
+     0.404,
+     0.404
+    ],
+    "pictures": [
+     {
+      "name": "houses_color",
+      "size": [
+       1024,
+       256
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "houses_orm",
+      "size": [
+       128,
+       32
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "houses_glow",
+      "size": [
+       256,
+       64
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [
+     "KHR_materials_emissive_strength"
+    ],
+    "bytes": 457092
+   },
+   "full": {
+    "triangles": 117324,
+    "size": [
+     3.192,
+     0.404,
+     0.404
+    ],
+    "pictures": [
+     {
+      "name": "terraces_orm",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "terraces_color",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "terraces_normal",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "terraces_glow",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [
+     "KHR_materials_emissive_strength"
+    ],
+    "bytes": 10495572
+   }
+  },
+  {
+   "id": "street_lamps",
+   "zh": "路灯",
+   "en": "Street lamp",
+   "group": "street",
+   "file": "glb/street_lamps.glb",
+   "preview": "previews/street_lamps.jpg",
+   "script": "pipeline/blender/models/orchard.py",
+   "light": {
+    "triangles": 296,
+    "size": [
+     0.034,
+     0.662,
+     0.318
+    ],
+    "pictures": [
+     {
+      "name": "street_lamps_orm",
+      "size": [
+       64,
+       64
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "street_lamps_color",
+      "size": [
+       128,
+       128
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "street_lamps_glow",
+      "size": [
+       64,
+       64
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [
+     "KHR_materials_emissive_strength"
+    ],
+    "bytes": 16872
+   },
+   "full": {
+    "triangles": 3272,
+    "size": [
+     0.034,
+     0.662,
+     0.321
+    ],
+    "pictures": [
+     {
+      "name": "street_lamps_swatch_color",
+      "size": [
+       16,
+       8
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "street_lamps_swatch_orm",
+      "size": [
+       16,
+       8
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "street_lamps_swatch_night",
+      "size": [
+       16,
+       8
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [],
+    "bytes": 83616
+   }
+  },
+  {
+   "id": "bus_stop",
+   "zh": "公交站",
+   "en": "Bus stop",
+   "group": "street",
+   "file": "glb/bus_stop.glb",
+   "preview": "previews/bus_stop.jpg",
+   "script": "pipeline/blender/models/street_things.py",
+   "light": {
+    "triangles": 4000,
+    "size": [
+     0.632,
+     0.288,
+     0.192
+    ],
+    "pictures": [
+     {
+      "name": "bus_stop_orm",
+      "size": [
+       512,
+       512
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "bus_stop_color",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "bus_stop_normal",
+      "size": [
+       512,
+       512
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "bus_stop_glow",
+      "size": [
+       512,
+       512
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [
+     "KHR_materials_emissive_strength"
+    ],
+    "bytes": 353920
+   },
+   "full": {
+    "triangles": 7890,
+    "size": [
+     0.632,
+     0.288,
+     0.192
+    ],
+    "pictures": [
+     {
+      "name": "bus_stop_orm",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "bus_stop_color",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "bus_stop_normal",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [
+     "KHR_materials_clearcoat",
+     "KHR_materials_emissive_strength"
+    ],
+    "bytes": 1312600
+   }
+  },
+  {
+   "id": "dragon_playground",
+   "zh": "龙头游乐场",
+   "en": "Dragon playground",
+   "group": "street",
+   "file": "glb/dragon_playground.glb",
+   "preview": "previews/dragon_playground.jpg",
+   "script": "pipeline/blender/models/street_things.py",
+   "light": {
+    "triangles": 40142,
+    "size": [
+     2.254,
+     0.712,
+     1.341
+    ],
+    "pictures": [
+     {
+      "name": "dragon_playground_swatch_color",
+      "size": [
+       96,
+       8
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "dragon_playground_swatch_orm",
+      "size": [
+       96,
+       8
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "mosaic_normal",
+      "size": [
+       512,
+       512
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "mosaic_red",
+      "size": [
+       512,
+       512
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "mosaic_blue",
+      "size": [
+       512,
+       512
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "mosaic_plum",
+      "size": [
+       512,
+       512
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [],
+    "bytes": 1573608
+   },
+   "full": {
+    "triangles": 58470,
+    "size": [
+     2.254,
+     0.712,
+     1.341
+    ],
+    "pictures": [
+     {
+      "name": "dragon_playground_swatch_color",
+      "size": [
+       96,
+       8
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "dragon_playground_swatch_orm",
+      "size": [
+       96,
+       8
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "mosaic_normal",
+      "size": [
+       512,
+       512
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "mosaic_red",
+      "size": [
+       512,
+       512
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "mosaic_blue",
+      "size": [
+       512,
+       512
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "mosaic_plum",
+      "size": [
+       512,
+       512
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [],
+    "bytes": 2688640
+   }
+  },
+  {
+   "id": "viaduct",
+   "zh": "高架桥与小列车",
+   "en": "Viaduct with a small train",
+   "group": "street",
+   "file": "glb/viaduct.glb",
+   "preview": "previews/viaduct.jpg",
+   "script": "pipeline/blender/models/citylife.py",
+   "light": {
+    "triangles": 17152,
+    "size": [
+     4.495,
+     0.616,
+     0.229
+    ],
+    "pictures": [
+     {
+      "name": "viaduct_orm",
+      "size": [
+       512,
+       512
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "viaduct_color",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "viaduct_normal",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [
+     "KHR_materials_clearcoat",
+     "KHR_materials_emissive_strength"
+    ],
+    "bytes": 902412
+   },
+   "full": {
+    "triangles": 17152,
+    "size": [
+     4.495,
+     0.616,
+     0.229
+    ],
+    "pictures": [
+     {
+      "name": "viaduct_orm",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "viaduct_color",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "viaduct_normal",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [
+     "KHR_materials_clearcoat",
+     "KHR_materials_emissive_strength"
+    ],
+    "bytes": 3216044
+   }
+  },
+  {
+   "id": "port",
+   "zh": "港口吊机",
+   "en": "Container port",
+   "group": "street",
+   "file": "glb/port.glb",
+   "preview": "previews/port.jpg",
+   "script": "pipeline/blender/models/port.py",
+   "light": {
+    "triangles": 38659,
+    "size": [
+     1.801,
+     1.401,
+     1.343
+    ],
+    "pictures": [
+     {
+      "name": "port_orm",
+      "size": [
+       512,
+       512
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "port_color",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "port_normal",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "port_glow",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [
+     "KHR_materials_emissive_strength"
+    ],
+    "bytes": 3128184
+   },
+   "full": {
+    "triangles": 378782,
+    "size": [
+     1.803,
+     1.402,
+     1.343
+    ],
+    "pictures": [
+     {
+      "name": "port_color",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "port_orm",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "port_glow",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [
+     "crane_haul"
+    ],
+    "shape_keys": [
+     "spreader_1_1"
+    ],
+    "extensions": [
+     "KHR_materials_emissive_strength"
+    ],
+    "bytes": 14384272
+   }
+  },
+  {
+   "id": "flag_pole",
+   "zh": "国旗与旗杆",
+   "en": "Flag on a pole",
+   "group": "street",
+   "file": "glb/flag_pole.glb",
+   "preview": "previews/flag_pole.jpg",
+   "script": "pipeline/blender/models/flags.py",
+   "light": {
+    "triangles": 21551,
+    "size": [
+     1.08,
+     2.115,
+     0.271
+    ],
+    "pictures": [
+     {
+      "name": "flag_pole_swatch_color",
+      "size": [
+       40,
+       8
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "flag_pole_swatch_orm",
+      "size": [
+       40,
+       8
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "flag_color",
+      "size": [
+       1024,
+       683
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "flag_normal",
+      "size": [
+       1024,
+       683
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [],
+    "bytes": 753328
+   },
+   "full": {
+    "triangles": 21551,
+    "size": [
+     1.08,
+     2.115,
+     0.271
+    ],
+    "pictures": [
+     {
+      "name": "flag_pole_swatch_color",
+      "size": [
+       40,
+       8
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "flag_pole_swatch_orm",
+      "size": [
+       40,
+       8
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "flag_color",
+      "size": [
+       2048,
+       1366
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "flag_normal",
+      "size": [
+       2048,
+       1366
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [],
+    "bytes": 2603648
+   }
+  },
+  {
+   "id": "poster_signs",
+   "zh": "禁止标志牌（3 块）",
+   "en": "Prohibition signs, 3",
+   "group": "street",
+   "file": "glb/poster_signs.glb",
+   "preview": "previews/poster_signs.jpg",
+   "script": "pipeline/blender/models/mrt.py",
+   "light": {
+    "triangles": 7740,
+    "size": [
+     1.878,
+     0.58,
+     0.048
+    ],
+    "pictures": [
+     {
+      "name": "poster_signs_normal",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "poster_signs_print",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "poster_signs_light",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "poster_signs_metal",
+      "size": [
+       512,
+       512
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [
+     "KHR_materials_clearcoat",
+     "KHR_materials_emissive_strength",
+     "KHR_materials_specular"
+    ],
+    "bytes": 407796
+   },
+   "full": {
+    "triangles": 7740,
+    "size": [
+     1.878,
+     0.58,
+     0.048
+    ],
+    "pictures": [
+     {
+      "name": "poster_signs_normal",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "poster_signs_print",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "poster_signs_light",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "poster_signs_metal",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [
+     "KHR_materials_clearcoat",
+     "KHR_materials_emissive_strength",
+     "KHR_materials_specular"
+    ],
+    "bytes": 922456
+   }
+  },
+  {
+   "id": "raintree",
+   "zh": "雨树（3 棵，远景用）",
+   "en": "Rain trees, 3, for a distance",
+   "group": "plants",
+   "file": "glb/raintree.glb",
+   "preview": "previews/raintree.jpg",
+   "script": "pipeline/blender/models/plants.py",
+   "light": {
+    "triangles": 19920,
+    "size": [
+     4.546,
+     0.773,
+     1.331
+    ],
+    "pictures": [
+     {
+      "name": "plant_mask",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "png"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [],
+    "bytes": 960744
+   },
+   "full": {
+    "triangles": 43986,
+    "size": [
+     4.546,
+     0.785,
+     1.331
+    ],
+    "pictures": [
+     {
+      "name": "raintree_orm",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "raintree_color",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "raintree_normal",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [],
+    "bytes": 7448440
+   }
+  },
+  {
+   "id": "raintree_near",
+   "zh": "雨树（2 棵，近景用）",
+   "en": "Rain trees, 2, for close views",
+   "group": "plants",
+   "file": "glb/raintree_near.glb",
+   "preview": "previews/raintree_near.jpg",
+   "script": "pipeline/blender/models/raintrees.py",
+   "light": {
+    "triangles": 7531,
+    "size": [
+     7.648,
+     1.539,
+     3.379
+    ],
+    "pictures": [
+     {
+      "name": "plant_mask",
+      "size": [
+       512,
+       512
+      ],
+      "type": "png"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [],
+    "bytes": 364032
+   },
+   "full": {
+    "triangles": 497014,
+    "size": [
+     7.661,
+     1.499,
+     3.415
+    ],
+    "pictures": [
+     {
+      "name": "raintree_near_orm",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "raintree_near_color",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "raintree_near_normal",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [],
+    "bytes": 49661188
+   }
+  },
+  {
+   "id": "coconut_palm",
+   "zh": "椰子树（5 棵）",
+   "en": "Coconut palms, 5",
+   "group": "plants",
+   "file": "glb/coconut_palm.glb",
+   "preview": "previews/coconut_palm.jpg",
+   "script": "pipeline/blender/models/coconut.py",
+   "light": {
+    "triangles": 19310,
+    "size": [
+     4.361,
+     0.898,
+     0.686
+    ],
+    "pictures": [
+     {
+      "name": "plant_mask",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "png"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [],
+    "bytes": 741576
+   },
+   "full": {
+    "triangles": 25916,
+    "size": [
+     4.294,
+     0.898,
+     0.677
+    ],
+    "pictures": [
+     {
+      "name": "coconut_palm_orm",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "coconut_palm_color",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "coconut_palm_normal",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [],
+    "bytes": 4594920
+   }
+  },
+  {
+   "id": "palms_other",
+   "zh": "其他棕榈（5 棵）",
+   "en": "Other palms, 5",
+   "group": "plants",
+   "file": "glb/palms_other.glb",
+   "preview": "previews/palms_other.jpg",
+   "script": "pipeline/blender/models/plants.py",
+   "light": {
+    "triangles": 9370,
+    "size": [
+     3.428,
+     0.906,
+     0.528
+    ],
+    "pictures": [
+     {
+      "name": "plant_mask",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "png"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [],
+    "bytes": 435772
+   },
+   "full": {
+    "triangles": 43884,
+    "size": [
+     3.428,
+     0.906,
+     0.528
+    ],
+    "pictures": [
+     {
+      "name": "palms_other_orm",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "palms_other_color",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "palms_other_normal",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [],
+    "bytes": 3427940
+   }
+  },
+  {
+   "id": "shrubs",
+   "zh": "灌木与九重葛（9 丛）",
+   "en": "Shrubs and bougainvillea, 9",
+   "group": "plants",
+   "file": "glb/shrubs.glb",
+   "preview": "previews/shrubs.jpg",
+   "script": "pipeline/blender/models/plants.py",
+   "light": {
+    "triangles": 12134,
+    "size": [
+     3.682,
+     0.184,
+     0.334
+    ],
+    "pictures": [
+     {
+      "name": "plant_mask",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "png"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [],
+    "bytes": 875356
+   },
+   "full": {
+    "triangles": 71936,
+    "size": [
+     3.682,
+     0.184,
+     0.334
+    ],
+    "pictures": [],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [],
+    "bytes": 3784784
+   }
+  },
+  {
+   "id": "jewel_plants",
+   "zh": "室内热带植物（24 种）",
+   "en": "Tropical plants, 24 kinds",
+   "group": "plants",
+   "file": "glb/jewel_plants.glb",
+   "preview": "previews/jewel_plants.jpg",
+   "script": "pipeline/blender/models/jewel_plants.py",
+   "light": {
+    "triangles": 89882,
+    "size": [
+     8.302,
+     4.22,
+     6.228
+    ],
+    "pictures": [
+     {
+      "name": "jewel_plants_cuticle",
+      "size": [
+       512,
+       512
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "jewel_plants_rib",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "jewel_plants_veins",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [
+     "KHR_materials_clearcoat"
+    ],
+    "bytes": 4696732
+   },
+   "full": {
+    "triangles": 390292,
+    "size": [
+     8.302,
+     4.22,
+     6.232
+    ],
+    "pictures": [
+     {
+      "name": "jewel_plants_cuticle",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "jewel_plants_rib",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "jewel_plants_veins",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [
+     "KHR_materials_clearcoat"
+    ],
+    "bytes": 17107820
+   }
+  },
+  {
+   "id": "plane",
+   "zh": "玩具客机",
+   "en": "Toy airliner",
+   "group": "transport",
+   "file": "glb/plane.glb",
+   "preview": "previews/plane.jpg",
+   "script": "pipeline/blender/models/airliner.py",
+   "light": {
+    "triangles": 25000,
+    "size": [
+     1.244,
+     0.63,
+     1.427
+    ],
+    "pictures": [
+     {
+      "name": "plane_orm",
+      "size": [
+       512,
+       512
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "plane_color",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "plane_normal",
+      "size": [
+       512,
+       512
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "plane_glow",
+      "size": [
+       512,
+       512
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [
+     "KHR_materials_emissive_strength"
+    ],
+    "bytes": 1221504
+   },
+   "full": {
+    "triangles": 96847,
+    "size": [
+     1.244,
+     0.63,
+     1.427
+    ],
+    "pictures": [
+     {
+      "name": "plane_orm",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "plane_color",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "plane_normal",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "plane_glow",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [
+     "KHR_materials_emissive_strength"
+    ],
+    "bytes": 5839644
+   }
+  },
+  {
+   "id": "train",
+   "zh": "地铁车厢",
+   "en": "Metro carriage",
+   "group": "transport",
+   "file": "glb/train.glb",
+   "preview": "previews/train.jpg",
+   "script": "pipeline/blender/models/mrt.py",
+   "light": {
+    "triangles": 24280,
+    "size": [
+     2.421,
+     0.806,
+     0.531
+    ],
+    "pictures": [
+     {
+      "name": "train_orm",
+      "size": [
+       512,
+       512
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "train_color",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "train_glow",
+      "size": [
+       512,
+       512
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [
+     "KHR_materials_emissive_strength"
+    ],
+    "bytes": 993132
+   },
+   "full": {
+    "triangles": 196908,
+    "size": [
+     2.421,
+     0.806,
+     0.529
+    ],
+    "pictures": [
+     {
+      "name": "train_orm",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "train_color",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "train_normal",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "train_cabin",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [
+     "KHR_materials_emissive_strength"
+    ],
+    "bytes": 10900380
+   }
+  },
+  {
+   "id": "bus",
+   "zh": "双层巴士",
+   "en": "Double-decker bus",
+   "group": "transport",
+   "file": "glb/bus.glb",
+   "preview": "previews/bus.jpg",
+   "script": "pipeline/blender/models/street_things.py",
+   "light": {
+    "triangles": 41395,
+    "size": [
+     0.19,
+     0.246,
+     0.565
+    ],
+    "pictures": [
+     {
+      "name": "bus_orm",
+      "size": [
+       512,
+       512
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "bus_color",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "bus_normal",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [
+     "KHR_materials_clearcoat",
+     "KHR_materials_emissive_strength"
+    ],
+    "bytes": 1577344
+   },
+   "full": {
+    "triangles": 41395,
+    "size": [
+     0.19,
+     0.246,
+     0.565
+    ],
+    "pictures": [
+     {
+      "name": "bus_orm",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "bus_color",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "bus_normal",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [
+     "KHR_materials_clearcoat",
+     "KHR_materials_emissive_strength"
+    ],
+    "bytes": 3022028
+   }
+  },
+  {
+   "id": "taxi",
+   "zh": "出租车",
+   "en": "Taxi",
+   "group": "transport",
+   "file": "glb/taxi.glb",
+   "preview": "previews/taxi.jpg",
+   "script": "pipeline/blender/models/vehicles.py",
+   "light": {
+    "triangles": 38700,
+    "size": [
+     0.137,
+     0.11,
+     0.255
+    ],
+    "pictures": [
+     {
+      "name": "taxi_orm",
+      "size": [
+       512,
+       512
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "taxi_color",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "taxi_normal",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [
+     "KHR_materials_clearcoat",
+     "KHR_materials_emissive_strength",
+     "KHR_materials_ior"
+    ],
+    "bytes": 1394192
+   },
+   "full": {
+    "triangles": 38700,
+    "size": [
+     0.137,
+     0.11,
+     0.255
+    ],
+    "pictures": [
+     {
+      "name": "taxi_orm",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "taxi_color",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "taxi_normal",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [
+     "KHR_materials_clearcoat",
+     "KHR_materials_emissive_strength",
+     "KHR_materials_ior"
+    ],
+    "bytes": 3118464
+   }
+  },
+  {
+   "id": "cable_car",
+   "zh": "红色缆车舱",
+   "en": "Red cable car cabin",
+   "group": "transport",
+   "file": "glb/cable_car.glb",
+   "preview": "previews/cable_car.jpg",
+   "script": "pipeline/blender/models/cablecar.py",
+   "light": {
+    "triangles": 49997,
+    "size": [
+     0.439,
+     0.904,
+     0.422
+    ],
+    "pictures": [
+     {
+      "name": "cable_car_pigments_color",
+      "size": [
+       256,
+       256
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "cable_car_pigments_orm",
+      "size": [
+       256,
+       256
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "cable_car_pigments_glow",
+      "size": [
+       256,
+       256
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "cable_car_orm",
+      "size": [
+       512,
+       512
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "cable_car_color",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "cable_car_normal",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "cable_car_glow",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [
+     "KHR_materials_emissive_strength"
+    ],
+    "bytes": 1409908
+   },
+   "full": {
+    "triangles": 122120,
+    "size": [
+     0.439,
+     0.904,
+     0.422
+    ],
+    "pictures": [
+     {
+      "name": "cable_car_pigments_color",
+      "size": [
+       256,
+       256
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "cable_car_pigments_orm",
+      "size": [
+       256,
+       256
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "cable_car_pigments_glow",
+      "size": [
+       256,
+       256
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "cable_car_orm",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "cable_car_color",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "cable_car_normal",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "cable_car_glow",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [
+     "KHR_materials_emissive_strength"
+    ],
+    "bytes": 4337116
+   }
+  },
+  {
+   "id": "cable_cabin",
+   "zh": "黄色缆车舱（开着门）",
+   "en": "Yellow cable car cabin, doors open",
+   "group": "transport",
+   "file": "glb/cable_cabin.glb",
+   "preview": "previews/cable_cabin.jpg",
+   "script": "pipeline/blender/models/cablecar.py",
+   "light": {
+    "triangles": 49928,
+    "size": [
+     2.544,
+     5.243,
+     2.448
+    ],
+    "pictures": [
+     {
+      "name": "cable_cabin_orm",
+      "size": [
+       512,
+       512
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "cable_cabin_color",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "cable_cabin_normal",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [
+     "KHR_materials_clearcoat"
+    ],
+    "bytes": 1254120
+   },
+   "full": {
+    "triangles": 122120,
+    "size": [
+     2.544,
+     5.246,
+     2.448
+    ],
+    "pictures": [
+     {
+      "name": "cable_cabin_orm",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "cable_cabin_color",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "cable_cabin_normal",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [
+     "KHR_materials_clearcoat"
+    ],
+    "bytes": 4351484
+   }
+  },
+  {
+   "id": "cable_station",
+   "zh": "缆车站",
+   "en": "Cable car station",
+   "group": "transport",
+   "file": "glb/cable_station.glb",
+   "preview": "previews/cable_station.jpg",
+   "script": "pipeline/blender/models/cablecar.py",
+   "light": {
+    "triangles": 59999,
+    "size": [
+     2.288,
+     1.559,
+     1.957
+    ],
+    "pictures": [
+     {
+      "name": "cable_station_swatch_night",
+      "size": [
+       256,
+       8
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "cable_station_pigments_color",
+      "size": [
+       256,
+       256
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "cable_station_pigments_orm",
+      "size": [
+       256,
+       256
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "cable_station_pigments_glow",
+      "size": [
+       256,
+       256
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "cable_station_orm",
+      "size": [
+       512,
+       512
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "cable_station_color",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "cable_station_normal",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [],
+    "bytes": 2319540
+   },
+   "full": {
+    "triangles": 266220,
+    "size": [
+     2.289,
+     1.559,
+     1.958
+    ],
+    "pictures": [
+     {
+      "name": "cable_station_swatch_night",
+      "size": [
+       256,
+       8
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "cable_station_pigments_color",
+      "size": [
+       256,
+       256
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "cable_station_pigments_orm",
+      "size": [
+       256,
+       256
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "cable_station_pigments_glow",
+      "size": [
+       256,
+       256
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "cable_station_orm",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "cable_station_color",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "cable_station_normal",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [],
+    "bytes": 11503592
+   }
+  },
+  {
+   "id": "bumboat",
+   "zh": "驳船",
+   "en": "Bumboat",
+   "group": "transport",
+   "file": "glb/bumboat.glb",
+   "preview": "previews/bumboat.jpg",
+   "script": "pipeline/blender/models/boats.py",
+   "light": {
+    "triangles": 29999,
+    "size": [
+     0.264,
+     0.299,
+     1.025
+    ],
+    "pictures": [
+     {
+      "name": "bumboat_orm",
+      "size": [
+       512,
+       512
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "bumboat_color",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "bumboat_normal",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "bumboat_glow",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [
+     "KHR_materials_emissive_strength"
+    ],
+    "bytes": 1613352
+   },
+   "full": {
+    "triangles": 109997,
+    "size": [
+     0.264,
+     0.3,
+     1.025
+    ],
+    "pictures": [
+     {
+      "name": "bumboat_orm",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "bumboat_color",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "bumboat_normal",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "bumboat_glow",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [
+     "KHR_materials_emissive_strength"
+    ],
+    "bytes": 7674384
+   }
+  },
+  {
+   "id": "cargo_ships",
+   "zh": "集装箱货轮",
+   "en": "Container ship",
+   "group": "transport",
+   "file": "glb/cargo_ships.glb",
+   "preview": "previews/cargo_ships.jpg",
+   "script": "pipeline/blender/models/boats.py",
+   "light": {
+    "triangles": 7158,
+    "size": [
+     0.485,
+     0.728,
+     2.832
+    ],
+    "pictures": [
+     {
+      "name": "cargo_ships_orm",
+      "size": [
+       256,
+       256
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "cargo_ships_color",
+      "size": [
+       512,
+       512
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "cargo_ships_normal",
+      "size": [
+       256,
+       256
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "cargo_ships_glow",
+      "size": [
+       256,
+       256
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [
+     "KHR_materials_emissive_strength"
+    ],
+    "bytes": 427308
+   },
+   "full": {
+    "triangles": 160000,
+    "size": [
+     0.485,
+     0.727,
+     2.839
+    ],
+    "pictures": [
+     {
+      "name": "cargo_ships_orm",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "cargo_ships_color",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "cargo_ships_normal",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "cargo_ships_glow",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [
+     "KHR_materials_emissive_strength"
+    ],
+    "bytes": 13520312
+   }
+  },
+  {
+   "id": "sail_tug",
+   "zh": "帆船与拖船",
+   "en": "Sailing boat and tug",
+   "group": "transport",
+   "file": "glb/sail_tug.glb",
+   "preview": "previews/sail_tug.jpg",
+   "script": "pipeline/blender/models/boats.py",
+   "light": {
+    "triangles": 7903,
+    "size": [
+     0.954,
+     1.104,
+     1.375
+    ],
+    "pictures": [
+     {
+      "name": "sail_tug_orm",
+      "size": [
+       256,
+       256
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "sail_tug_color",
+      "size": [
+       512,
+       512
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "sail_tug_normal",
+      "size": [
+       256,
+       256
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "sail_tug_glow",
+      "size": [
+       256,
+       256
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [
+     "KHR_materials_emissive_strength"
+    ],
+    "bytes": 418668
+   },
+   "full": {
+    "triangles": 153541,
+    "size": [
+     0.951,
+     1.104,
+     1.378
+    ],
+    "pictures": [
+     {
+      "name": "sail_tug_orm",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "sail_tug_color",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "sail_tug_normal",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "sail_tug_glow",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [
+     "KHR_materials_emissive_strength"
+    ],
+    "bytes": 9695104
+   }
+  },
+  {
+   "id": "peacock",
+   "zh": "孔雀",
+   "en": "Peacock",
+   "group": "animals",
+   "file": "glb/peacock.glb",
+   "preview": "previews/peacock.jpg",
+   "script": "pipeline/blender/models/peacock.py",
+   "light": {
+    "triangles": 119780,
+    "size": [
+     0.43,
+     0.89,
+     2.271
+    ],
+    "pictures": [
+     {
+      "name": "pavo_root",
+      "size": [
+       16,
+       64
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "pavo_barb",
+      "size": [
+       256,
+       256
+      ],
+      "type": "png"
+     },
+     {
+      "name": "pavo_ocellus",
+      "size": [
+       512,
+       512
+      ],
+      "type": "png"
+     },
+     {
+      "name": "pavo_mantle",
+      "size": [
+       256,
+       256
+      ],
+      "type": "png"
+     },
+     {
+      "name": "pavo_barred",
+      "size": [
+       256,
+       256
+      ],
+      "type": "png"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [
+     "KHR_materials_anisotropy",
+     "KHR_materials_clearcoat",
+     "KHR_materials_ior",
+     "KHR_materials_sheen",
+     "KHR_materials_specular"
+    ],
+    "bytes": 10508324
+   },
+   "full": {
+    "triangles": 1494048,
+    "size": [
+     0.444,
+     0.893,
+     2.325
+    ],
+    "pictures": [
+     {
+      "name": "pavo_root",
+      "size": [
+       16,
+       64
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "pavo_barb",
+      "size": [
+       256,
+       256
+      ],
+      "type": "png"
+     },
+     {
+      "name": "pavo_ocellus",
+      "size": [
+       512,
+       512
+      ],
+      "type": "png"
+     },
+     {
+      "name": "pavo_mantle",
+      "size": [
+       256,
+       256
+      ],
+      "type": "png"
+     },
+     {
+      "name": "pavo_barred",
+      "size": [
+       256,
+       256
+      ],
+      "type": "png"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [
+     "inhale",
+     "reach",
+     "hold",
+     "sway",
+     "drag",
+     "step",
+     "lift"
+    ],
+    "extensions": [
+     "KHR_materials_anisotropy",
+     "KHR_materials_clearcoat",
+     "KHR_materials_ior",
+     "KHR_materials_sheen",
+     "KHR_materials_specular"
+    ],
+    "bytes": 125238172
+   }
+  },
+  {
+   "id": "monitor",
+   "zh": "水巨蜥",
+   "en": "Water monitor",
+   "group": "animals",
+   "file": "glb/monitor.glb",
+   "preview": "previews/monitor.jpg",
+   "script": "pipeline/blender/models/monitor.py",
+   "light": {
+    "triangles": 24999,
+    "size": [
+     0.895,
+     0.437,
+     0.867
+    ],
+    "pictures": [
+     {
+      "name": "monitor_orm",
+      "size": [
+       512,
+       512
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "monitor_color",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "monitor_normal",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [],
+    "bytes": 1562528
+   },
+   "full": {
+    "triangles": 700000,
+    "size": [
+     0.895,
+     0.438,
+     0.869
+    ],
+    "pictures": [
+     {
+      "name": "monitor_orm",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "monitor_color",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "monitor_normal",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [],
+    "bytes": 42999384
+   }
+  },
+  {
+   "id": "birds",
+   "zh": "鸽子",
+   "en": "Pigeon",
+   "group": "animals",
+   "file": "glb/birds.glb",
+   "preview": "previews/birds.jpg",
+   "script": "pipeline/blender/models/pigeon.py",
+   "light": {
+    "triangles": 64468,
+    "size": [
+     0.052,
+     0.099,
+     0.154
+    ],
+    "pictures": [],
+    "animations": [],
+    "shape_keys": [
+     "alert",
+     "fly",
+     "peck",
+     "ahead",
+     "aside",
+     "above",
+     "curl",
+     "fold",
+     "half",
+     "bend",
+     "twist",
+     "fan",
+     "flex"
+    ],
+    "extensions": [
+     "KHR_materials_clearcoat",
+     "KHR_materials_sheen"
+    ],
+    "bytes": 8206576
+   },
+   "full": {
+    "triangles": 64468,
+    "size": [
+     0.052,
+     0.099,
+     0.154
+    ],
+    "pictures": [],
+    "animations": [],
+    "shape_keys": [
+     "alert",
+     "fly",
+     "peck",
+     "ahead",
+     "aside",
+     "above",
+     "curl",
+     "fold",
+     "half",
+     "bend",
+     "twist",
+     "fan",
+     "flex"
+    ],
+    "extensions": [
+     "KHR_materials_clearcoat",
+     "KHR_materials_sheen"
+    ],
+    "bytes": 8206576
+   }
+  },
+  {
+   "id": "tiger",
+   "zh": "虎",
+   "en": "Tiger",
+   "group": "animals",
+   "file": "glb/tiger.glb",
+   "preview": "previews/tiger.jpg",
+   "script": "pipeline/blender/models/tiger.py",
+   "light": {
+    "triangles": 22948,
+    "size": [
+     0.551,
+     0.54,
+     1.217
+    ],
+    "pictures": [
+     {
+      "name": "tiger_orm",
+      "size": [
+       512,
+       512
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "tiger_color",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "tiger_normal",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [],
+    "bytes": 1481740
+   },
+   "full": {
+    "triangles": 1469818,
+    "size": [
+     0.577,
+     0.544,
+     1.224
+    ],
+    "pictures": [
+     {
+      "name": "tiger_orm",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "tiger_color",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "tiger_normal",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [],
+    "bytes": 136712900
+   }
+  },
+  {
+   "id": "elephant",
+   "zh": "亚洲象",
+   "en": "Asian elephant",
+   "group": "animals",
+   "file": "glb/elephant.glb",
+   "preview": "previews/elephant.jpg",
+   "script": "pipeline/blender/models/elephant.py",
+   "light": {
+    "triangles": 25000,
+    "size": [
+     0.756,
+     0.959,
+     1.556
+    ],
+    "pictures": [
+     {
+      "name": "elephant_orm",
+      "size": [
+       512,
+       512
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "elephant_color",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "elephant_normal",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [],
+    "bytes": 1653216
+   },
+   "full": {
+    "triangles": 490029,
+    "size": [
+     0.757,
+     0.959,
+     1.555
+    ],
+    "pictures": [
+     {
+      "name": "elephant_orm",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "elephant_color",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "elephant_normal",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [],
+    "bytes": 21966980
+   }
+  },
+  {
+   "id": "pangolin",
+   "zh": "穿山甲",
+   "en": "Pangolin",
+   "group": "animals",
+   "file": "glb/pangolin.glb",
+   "preview": "previews/pangolin.jpg",
+   "script": "pipeline/blender/models/pangolin.py",
+   "light": {
+    "triangles": 24987,
+    "size": [
+     0.501,
+     0.548,
+     0.992
+    ],
+    "pictures": [
+     {
+      "name": "pangolin_orm",
+      "size": [
+       512,
+       512
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "pangolin_color",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "pangolin_normal",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [],
+    "bytes": 2204832
+   },
+   "full": {
+    "triangles": 359771,
+    "size": [
+     0.501,
+     0.548,
+     0.992
+    ],
+    "pictures": [
+     {
+      "name": "pangolin_orm",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "pangolin_color",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "pangolin_normal",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [],
+    "bytes": 21722676
+   }
+  },
+  {
+   "id": "otter_stand",
+   "zh": "站着的水獭（一大一小）",
+   "en": "Otters standing, two",
+   "group": "animals",
+   "file": "glb/otter_stand.glb",
+   "preview": "previews/otter_stand.jpg",
+   "script": "pipeline/blender/models/zoo_otters.py",
+   "light": {
+    "triangles": 84744,
+    "size": [
+     0.801,
+     0.556,
+     0.52
+    ],
+    "pictures": [
+     {
+      "name": "otter_stand_orm",
+      "size": [
+       512,
+       512
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "otter_stand_color",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "otter_stand_normal",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [],
+    "bytes": 4670232
+   },
+   "full": {
+    "triangles": 84744,
+    "size": [
+     0.801,
+     0.556,
+     0.52
+    ],
+    "pictures": [
+     {
+      "name": "otter_stand_orm",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "otter_stand_color",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "otter_stand_normal",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [],
+    "bytes": 7810608
+   }
+  },
+  {
+   "id": "otter_swim",
+   "zh": "游水的水獭",
+   "en": "Otter swimming",
+   "group": "animals",
+   "file": "glb/otter_swim.glb",
+   "preview": "previews/otter_swim.jpg",
+   "script": "pipeline/blender/models/zoo_otters.py",
+   "light": {
+    "triangles": 45192,
+    "size": [
+     0.37,
+     0.281,
+     1.0
+    ],
+    "pictures": [
+     {
+      "name": "otter_swim_orm",
+      "size": [
+       512,
+       512
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "otter_swim_color",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "otter_swim_normal",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [],
+    "bytes": 2642204
+   },
+   "full": {
+    "triangles": 45192,
+    "size": [
+     0.37,
+     0.281,
+     1.0
+    ],
+    "pictures": [
+     {
+      "name": "otter_swim_orm",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "otter_swim_color",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "otter_swim_normal",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [],
+    "bytes": 5649680
+   }
+  },
+  {
+   "id": "otter_pup",
+   "zh": "小水獭",
+   "en": "Otter pup",
+   "group": "animals",
+   "file": "glb/otter_pup.glb",
+   "preview": "previews/otter_pup.jpg",
+   "script": "pipeline/blender/models/zoo_otters.py",
+   "light": {
+    "triangles": 45192,
+    "size": [
+     0.277,
+     0.225,
+     0.62
+    ],
+    "pictures": [
+     {
+      "name": "otter_pup_orm",
+      "size": [
+       512,
+       512
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "otter_pup_color",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "otter_pup_normal",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [],
+    "bytes": 2653820
+   },
+   "full": {
+    "triangles": 45192,
+    "size": [
+     0.277,
+     0.225,
+     0.62
+    ],
+    "pictures": [
+     {
+      "name": "otter_pup_orm",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "otter_pup_color",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "otter_pup_normal",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [],
+    "bytes": 5511128
+   }
+  },
+  {
+   "id": "manta",
+   "zh": "蝠鲼",
+   "en": "Manta ray",
+   "group": "animals",
+   "file": "glb/manta.glb",
+   "preview": "previews/manta.jpg",
+   "script": "pipeline/blender/models/manta.py",
+   "light": {
+    "triangles": 22980,
+    "size": [
+     1.205,
+     0.318,
+     1.261
+    ],
+    "pictures": [
+     {
+      "name": "manta_orm",
+      "size": [
+       512,
+       512
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "manta_color",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "manta_normal",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [],
+    "bytes": 677808
+   },
+   "full": {
+    "triangles": 163988,
+    "size": [
+     1.205,
+     0.318,
+     1.261
+    ],
+    "pictures": [
+     {
+      "name": "manta_orm",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "manta_color",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "manta_normal",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [],
+    "bytes": 6128240
+   }
+  },
+  {
+   "id": "jellyfish",
+   "zh": "水母",
+   "en": "Jellyfish",
+   "group": "animals",
+   "file": "glb/jellyfish.glb",
+   "preview": "previews/jellyfish.jpg",
+   "script": "pipeline/blender/models/jellyfish.py",
+   "light": {
+    "triangles": 24704,
+    "size": [
+     0.512,
+     1.099,
+     0.485
+    ],
+    "pictures": [
+     {
+      "name": "jellyfish_orm",
+      "size": [
+       512,
+       512
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "jellyfish_color",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "jellyfish_normal",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "jellyfish_glow",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [
+     "KHR_materials_emissive_strength"
+    ],
+    "bytes": 939256
+   },
+   "full": {
+    "triangles": 136576,
+    "size": [
+     0.512,
+     1.099,
+     0.485
+    ],
+    "pictures": [
+     {
+      "name": "jellyfish_orm",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "jellyfish_color",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "jellyfish_normal",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "jellyfish_glow",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [
+     "KHR_materials_emissive_strength"
+    ],
+    "bytes": 6808792
+   }
+  },
+  {
+   "id": "leafy_dragon",
+   "zh": "叶海龙",
+   "en": "Leafy seadragon",
+   "group": "animals",
+   "file": "glb/leafy_dragon.glb",
+   "preview": "previews/leafy_dragon.jpg",
+   "script": "pipeline/blender/models/leafy_dragon.py",
+   "light": {
+    "triangles": 23812,
+    "size": [
+     0.153,
+     0.745,
+     1.079
+    ],
+    "pictures": [
+     {
+      "name": "leafy_dragon_orm",
+      "size": [
+       512,
+       512
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "leafy_dragon_color",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "leafy_dragon_normal",
+      "size": [
+       512,
+       512
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [],
+    "bytes": 914832
+   },
+   "full": {
+    "triangles": 185174,
+    "size": [
+     0.154,
+     0.746,
+     1.08
+    ],
+    "pictures": [
+     {
+      "name": "leafy_dragon_orm",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "leafy_dragon_color",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "leafy_dragon_normal",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [],
+    "bytes": 7062548
+   }
+  },
+  {
+   "id": "koi",
+   "zh": "锦鲤（3 条）",
+   "en": "Koi, 3",
+   "group": "animals",
+   "file": "glb/koi.glb",
+   "preview": "previews/koi.jpg",
+   "script": null,
+   "light": {
+    "triangles": 15030,
+    "size": [
+     0.444,
+     0.109,
+     0.3
+    ],
+    "pictures": [
+     {
+      "name": "koi_orm",
+      "size": [
+       512,
+       512
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "koi_color",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "koi_normal",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [],
+    "bytes": 582572
+   },
+   "full": {
+    "triangles": 15030,
+    "size": [
+     0.444,
+     0.109,
+     0.3
+    ],
+    "pictures": [
+     {
+      "name": "koi_orm",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "koi_color",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "koi_normal",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [],
+    "bytes": 1890440
+   }
+  },
+  {
+   "id": "minnow",
+   "zh": "小河鱼（3 条）",
+   "en": "River fish, 3",
+   "group": "animals",
+   "file": "glb/minnow.glb",
+   "preview": "previews/minnow.jpg",
+   "script": null,
+   "light": {
+    "triangles": 8862,
+    "size": [
+     0.208,
+     0.061,
+     0.205
+    ],
+    "pictures": [
+     {
+      "name": "minnow_orm",
+      "size": [
+       512,
+       512
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "minnow_color",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "minnow_normal",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [],
+    "bytes": 431604
+   },
+   "full": {
+    "triangles": 8862,
+    "size": [
+     0.208,
+     0.061,
+     0.205
+    ],
+    "pictures": [
+     {
+      "name": "minnow_orm",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "minnow_color",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "minnow_normal",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [],
+    "bytes": 1641452
+   }
+  },
+  {
+   "id": "chicken_rice",
+   "zh": "海南鸡饭",
+   "en": "Hainanese chicken rice",
+   "group": "food",
+   "file": "glb/chicken_rice.glb",
+   "preview": "previews/chicken_rice.jpg",
+   "script": "pipeline/blender/models/chickenrice.py",
+   "light": {
+    "triangles": 28932,
+    "size": [
+     0.988,
+     0.217,
+     0.988
+    ],
+    "pictures": [
+     {
+      "name": "chicken_rice_orm",
+      "size": [
+       512,
+       512
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "chicken_rice_color",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "chicken_rice_normal",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "chicken_rice_glow",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [
+     "KHR_materials_emissive_strength"
+    ],
+    "bytes": 1429200
+   },
+   "full": {
+    "triangles": 1351008,
+    "size": [
+     0.988,
+     0.217,
+     0.988
+    ],
+    "pictures": [
+     {
+      "name": "chicken_rice_orm",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "chicken_rice_color",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "chicken_rice_normal",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "chicken_rice_glow",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [
+     "KHR_materials_clearcoat",
+     "KHR_materials_emissive_strength",
+     "KHR_materials_ior",
+     "KHR_materials_specular"
+    ],
+    "bytes": 50540208
+   }
+  },
+  {
+   "id": "kaya_set",
+   "zh": "咖椰吐司套餐",
+   "en": "Kaya toast set",
+   "group": "food",
+   "file": "glb/kaya_set.glb",
+   "preview": "previews/kaya_set.jpg",
+   "script": "pipeline/blender/models/kayatoast.py",
+   "light": {
+    "triangles": 99920,
+    "size": [
+     0.787,
+     0.187,
+     0.824
+    ],
+    "pictures": [
+     {
+      "name": "kaya_set_orm",
+      "size": [
+       512,
+       512
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "kaya_set_color",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "kaya_set_normal",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [
+     "KHR_materials_clearcoat"
+    ],
+    "bytes": 2913192
+   },
+   "full": {
+    "triangles": 479024,
+    "size": [
+     0.787,
+     0.187,
+     0.824
+    ],
+    "pictures": [
+     {
+      "name": "kaya_set_orm",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "kaya_set_color",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "kaya_set_normal",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [
+     "KHR_materials_clearcoat"
+    ],
+    "bytes": 16804152
+   }
+  },
+  {
+   "id": "kopi_bag",
+   "zh": "袋装咖啡",
+   "en": "Coffee in a bag",
+   "group": "food",
+   "file": "glb/kopi_bag.glb",
+   "preview": "previews/kopi_bag.jpg",
+   "script": "pipeline/blender/models/street_things.py",
+   "light": {
+    "triangles": 54368,
+    "size": [
+     0.551,
+     0.911,
+     0.32
+    ],
+    "pictures": [
+     {
+      "name": "kopi_bag_orm",
+      "size": [
+       512,
+       512
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "kopi_bag_color",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "kopi_bag_normal",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [
+     "rise_right",
+     "rise_left"
+    ],
+    "extensions": [
+     "KHR_materials_clearcoat",
+     "KHR_materials_ior"
+    ],
+    "bytes": 1548220
+   },
+   "full": {
+    "triangles": 54368,
+    "size": [
+     0.551,
+     0.911,
+     0.32
+    ],
+    "pictures": [
+     {
+      "name": "kopi_bag_orm",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "kopi_bag_color",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "kopi_bag_normal",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [
+     "rise_right",
+     "rise_left"
+    ],
+    "extensions": [
+     "KHR_materials_clearcoat",
+     "KHR_materials_ior"
+    ],
+    "bytes": 2089000
+   }
+  },
+  {
+   "id": "laksa",
+   "zh": "叻沙",
+   "en": "Laksa",
+   "group": "food",
+   "file": "glb/laksa.glb",
+   "preview": "previews/laksa.jpg",
+   "script": "pipeline/blender/models/laksa.py",
+   "light": {
+    "triangles": 49996,
+    "size": [
+     0.738,
+     0.414,
+     0.845
+    ],
+    "pictures": [
+     {
+      "name": "laksa_transfer",
+      "size": [
+       1024,
+       256
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "laksa_orm",
+      "size": [
+       512,
+       512
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "laksa_color",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "laksa_normal",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [],
+    "bytes": 2140328
+   },
+   "full": {
+    "triangles": 246709,
+    "size": [
+     0.739,
+     0.414,
+     0.846
+    ],
+    "pictures": [
+     {
+      "name": "laksa_transfer",
+      "size": [
+       2048,
+       512
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "laksa_orm",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "laksa_color",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "laksa_normal",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [],
+    "bytes": 12551380
+   }
+  },
+  {
+   "id": "chilli_crab",
+   "zh": "辣椒蟹",
+   "en": "Chilli crab",
+   "group": "food",
+   "file": "glb/chilli_crab.glb",
+   "preview": "previews/chilli_crab.jpg",
+   "script": "pipeline/blender/models/chilli_crab.py",
+   "light": {
+    "triangles": 29414,
+    "size": [
+     1.134,
+     0.305,
+     1.641
+    ],
+    "pictures": [
+     {
+      "name": "chilli_crab_orm",
+      "size": [
+       512,
+       512
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "chilli_crab_color",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "chilli_crab_normal",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [],
+    "bytes": 2670600
+   },
+   "full": {
+    "triangles": 235158,
+    "size": [
+     1.133,
+     0.306,
+     1.642
+    ],
+    "pictures": [
+     {
+      "name": "chilli_crab_orm",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "chilli_crab_color",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "chilli_crab_normal",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [
+     "KHR_materials_clearcoat"
+    ],
+    "bytes": 12571508
+   }
+  },
+  {
+   "id": "satay",
+   "zh": "沙爹",
+   "en": "Satay",
+   "group": "food",
+   "file": "glb/satay.glb",
+   "preview": "previews/satay.jpg",
+   "script": "pipeline/blender/models/satay.py",
+   "light": {
+    "triangles": 29370,
+    "size": [
+     1.087,
+     0.221,
+     1.129
+    ],
+    "pictures": [
+     {
+      "name": "satay_orm",
+      "size": [
+       512,
+       512
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "satay_color",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "satay_normal",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [],
+    "bytes": 2684896
+   },
+   "full": {
+    "triangles": 421770,
+    "size": [
+     1.087,
+     0.222,
+     1.128
+    ],
+    "pictures": [
+     {
+      "name": "satay_orm",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "satay_color",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "satay_normal",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [],
+    "bytes": 17077736
+   }
+  },
+  {
+   "id": "prata",
+   "zh": "印度煎饼",
+   "en": "Roti prata",
+   "group": "food",
+   "file": "glb/prata.glb",
+   "preview": "previews/prata.jpg",
+   "script": "pipeline/blender/models/prata.py",
+   "light": {
+    "triangles": 28715,
+    "size": [
+     0.999,
+     0.202,
+     0.999
+    ],
+    "pictures": [
+     {
+      "name": "prata_orm",
+      "size": [
+       512,
+       512
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "prata_color",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "prata_normal",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [],
+    "bytes": 2449508
+   },
+   "full": {
+    "triangles": 326844,
+    "size": [
+     1.0,
+     0.2,
+     1.0
+    ],
+    "pictures": [
+     {
+      "name": "prata_orm",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "prata_color",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "prata_normal",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [
+     "KHR_materials_clearcoat",
+     "KHR_materials_ior",
+     "KHR_materials_specular"
+    ],
+    "bytes": 15630472
+   }
+  },
+  {
+   "id": "nasi_lemak",
+   "zh": "椰浆饭",
+   "en": "Nasi lemak",
+   "group": "food",
+   "file": "glb/nasi_lemak.glb",
+   "preview": "previews/nasi_lemak.jpg",
+   "script": "pipeline/blender/models/nasi_lemak.py",
+   "light": {
+    "triangles": 29352,
+    "size": [
+     1.0,
+     0.229,
+     1.0
+    ],
+    "pictures": [
+     {
+      "name": "nasi_lemak_orm",
+      "size": [
+       512,
+       512
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "nasi_lemak_color",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "nasi_lemak_normal",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "nasi_lemak_glow",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [
+     "KHR_materials_emissive_strength"
+    ],
+    "bytes": 1530632
+   },
+   "full": {
+    "triangles": 1394060,
+    "size": [
+     1.0,
+     0.234,
+     1.0
+    ],
+    "pictures": [
+     {
+      "name": "nasi_lemak_orm",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "nasi_lemak_color",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "nasi_lemak_normal",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "nasi_lemak_glow",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [
+     "KHR_materials_clearcoat",
+     "KHR_materials_emissive_strength",
+     "KHR_materials_ior"
+    ],
+    "bytes": 50247620
+   }
+  },
+  {
+   "id": "curry_puff",
+   "zh": "咖喱角",
+   "en": "Curry puffs",
+   "group": "food",
+   "file": "glb/curry_puff.glb",
+   "preview": "previews/curry_puff.jpg",
+   "script": "pipeline/blender/models/curry_puff.py",
+   "light": {
+    "triangles": 60110,
+    "size": [
+     0.815,
+     0.157,
+     0.809
+    ],
+    "pictures": [
+     {
+      "name": "curry_puff_orm",
+      "size": [
+       512,
+       512
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "curry_puff_color",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "curry_puff_normal",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [
+     "KHR_materials_clearcoat",
+     "KHR_materials_ior",
+     "KHR_materials_specular"
+    ],
+    "bytes": 2360200
+   },
+   "full": {
+    "triangles": 492564,
+    "size": [
+     0.815,
+     0.157,
+     0.809
+    ],
+    "pictures": [
+     {
+      "name": "curry_puff_orm",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "curry_puff_color",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "curry_puff_normal",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [
+     "KHR_materials_clearcoat",
+     "KHR_materials_ior",
+     "KHR_materials_specular"
+    ],
+    "bytes": 21285368
+   }
+  },
+  {
+   "id": "coconut_shake",
+   "zh": "椰子冰沙",
+   "en": "Coconut shake",
+   "group": "food",
+   "file": "glb/coconut_shake.glb",
+   "preview": "previews/coconut_shake.jpg",
+   "script": "pipeline/blender/models/coconut_shake.py",
+   "light": {
+    "triangles": 24320,
+    "size": [
+     0.772,
+     1.072,
+     0.66
+    ],
+    "pictures": [
+     {
+      "name": "coconut_shake_orm",
+      "size": [
+       512,
+       512
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "coconut_shake_color",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "coconut_shake_normal",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [],
+    "bytes": 2059116
+   },
+   "full": {
+    "triangles": 274830,
+    "size": [
+     0.773,
+     1.072,
+     0.659
+    ],
+    "pictures": [
+     {
+      "name": "coconut_shake_orm",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "coconut_shake_color",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "coconut_shake_normal",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [],
+    "bytes": 11005208
+   }
+  },
+  {
+   "id": "pandan_cake",
+   "zh": "斑斓蛋糕",
+   "en": "Pandan cake",
+   "group": "food",
+   "file": "glb/pandan_cake.glb",
+   "preview": "previews/pandan_cake.jpg",
+   "script": "pipeline/blender/models/pandan_cake.py",
+   "light": {
+    "triangles": 30000,
+    "size": [
+     1.0,
+     0.301,
+     1.0
+    ],
+    "pictures": [
+     {
+      "name": "pandan_cake_orm",
+      "size": [
+       512,
+       512
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "pandan_cake_color",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "pandan_cake_normal",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "pandan_cake_glow",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [
+     "KHR_materials_emissive_strength"
+    ],
+    "bytes": 2247732
+   },
+   "full": {
+    "triangles": 1404236,
+    "size": [
+     1.0,
+     0.301,
+     1.0
+    ],
+    "pictures": [
+     {
+      "name": "pandan_cake_orm",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "pandan_cake_color",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "pandan_cake_normal",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "pandan_cake_glow",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [
+     "KHR_materials_clearcoat",
+     "KHR_materials_emissive_strength",
+     "KHR_materials_ior",
+     "KHR_materials_specular"
+    ],
+    "bytes": 46878616
+   }
+  },
+  {
+   "id": "platform",
+   "zh": "地铁站台",
+   "en": "Metro platform",
+   "group": "scenes",
+   "file": "glb/platform.glb",
+   "preview": "previews/platform.jpg",
+   "script": "pipeline/blender/models/mrt.py",
+   "light": {
+    "triangles": 91829,
+    "size": [
+     11.541,
+     5.612,
+     7.806
+    ],
+    "pictures": [
+     {
+      "name": "platform_orm",
+      "size": [
+       512,
+       512
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "platform_color",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "platform_normal",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "platform_dot_lenses",
+      "size": [
+       1024,
+       128
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "platform_dot_light",
+      "size": [
+       64,
+       16
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "platform_panel",
+      "size": [
+       64,
+       16
+      ],
+      "type": "png"
+     },
+     {
+      "name": "platform_poster_1",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "platform_poster_2",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "platform_poster_3",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [
+     "KHR_materials_clearcoat",
+     "KHR_materials_emissive_strength"
+    ],
+    "bytes": 3295544
+   },
+   "full": {
+    "triangles": 534349,
+    "size": [
+     11.541,
+     5.612,
+     7.806
+    ],
+    "pictures": [
+     {
+      "name": "platform_orm",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "platform_color",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "platform_normal",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "platform_dot_lenses",
+      "size": [
+       2048,
+       256
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "platform_dot_light",
+      "size": [
+       64,
+       16
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "platform_panel",
+      "size": [
+       64,
+       16
+      ],
+      "type": "png"
+     },
+     {
+      "name": "platform_poster_1",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "platform_poster_2",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "platform_poster_3",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [
+     "KHR_materials_clearcoat",
+     "KHR_materials_emissive_strength"
+    ],
+    "bytes": 16446148
+   }
+  },
+  {
+   "id": "stadium_finish",
+   "zh": "体育场与终点线",
+   "en": "Stadium with the finish",
+   "group": "scenes",
+   "file": "glb/stadium_finish.glb",
+   "preview": "previews/stadium_finish.jpg",
+   "script": "pipeline/blender/models/stadium_finish.py",
+   "light": {
+    "triangles": 156813,
+    "size": [
+     3.075,
+     0.809,
+     4.089
+    ],
+    "pictures": [
+     {
+      "name": "stadium_finish_orm",
+      "size": [
+       512,
+       512
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "stadium_finish_color",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "stadium_finish_normal",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "stadium_finish_glow",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [
+     "KHR_materials_clearcoat",
+     "KHR_materials_emissive_strength",
+     "KHR_materials_sheen"
+    ],
+    "bytes": 3339892
+   },
+   "full": {
+    "triangles": 744167,
+    "size": [
+     3.075,
+     0.81,
+     4.089
+    ],
+    "pictures": [
+     {
+      "name": "stadium_finish_orm",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "stadium_finish_color",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "stadium_finish_normal",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "stadium_finish_glow",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [
+     "KHR_materials_clearcoat",
+     "KHR_materials_emissive_strength",
+     "KHR_materials_sheen"
+    ],
+    "bytes": 24350672
+   }
+  },
+  {
+   "id": "night_safari",
+   "zh": "夜间动物园一角",
+   "en": "Corner of the night zoo",
+   "group": "scenes",
+   "file": "glb/night_safari.glb",
+   "preview": "previews/night_safari.jpg",
+   "script": "pipeline/blender/fx/night_safari.py",
+   "light": {
+    "triangles": 61564,
+    "size": [
+     3.025,
+     1.966,
+     1.928
+    ],
+    "pictures": [
+     {
+      "name": "mandai_leaves_ramps",
+      "size": [
+       256,
+       256
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "mandai_leaves_wet",
+      "size": [
+       256,
+       256
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "mandai_leaves_moon",
+      "size": [
+       256,
+       256
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "night_safari_moon",
+      "size": [
+       256,
+       256
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "waterhole_moon",
+      "size": [
+       128,
+       128
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "night_safari_orm",
+      "size": [
+       512,
+       512
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "night_safari_color",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "night_safari_normal",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [
+     "KHR_materials_clearcoat",
+     "KHR_materials_emissive_strength",
+     "KHR_materials_ior"
+    ],
+    "bytes": 10546344
+   },
+   "full": {
+    "triangles": 731975,
+    "size": [
+     3.055,
+     1.972,
+     1.928
+    ],
+    "pictures": [
+     {
+      "name": "mandai_leaves_ramps",
+      "size": [
+       256,
+       256
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "mandai_leaves_wet",
+      "size": [
+       256,
+       256
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "mandai_leaves_moon",
+      "size": [
+       256,
+       256
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "night_safari_moon",
+      "size": [
+       256,
+       256
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "waterhole_moon",
+      "size": [
+       128,
+       128
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "night_safari_orm",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "night_safari_color",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "night_safari_normal",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [
+     "KHR_materials_clearcoat",
+     "KHR_materials_emissive_strength",
+     "KHR_materials_ior"
+    ],
+    "bytes": 33869216
+   }
+  },
+  {
+   "id": "otter_walk",
+   "zh": "木栈道与拱桥",
+   "en": "Boardwalk and bridge",
+   "group": "scenes",
+   "file": "glb/otter_walk.glb",
+   "preview": "previews/otter_walk.jpg",
+   "script": "pipeline/blender/fx/zoo_a.py",
+   "light": {
+    "triangles": 50284,
+    "size": [
+     12.26,
+     1.613,
+     3.729
+    ],
+    "pictures": [
+     {
+      "name": "otter_walk_orm",
+      "size": [
+       512,
+       512
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "otter_walk_color",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "otter_walk_normal",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [],
+    "bytes": 1567564
+   },
+   "full": {
+    "triangles": 112644,
+    "size": [
+     12.26,
+     1.613,
+     3.729
+    ],
+    "pictures": [
+     {
+      "name": "otter_walk_orm",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "otter_walk_color",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "otter_walk_normal",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [],
+    "bytes": 5341788
+   }
+  },
+  {
+   "id": "bell",
+   "zh": "铜铃架",
+   "en": "Bell on a trestle",
+   "group": "scenes",
+   "file": "glb/bell.glb",
+   "preview": "previews/bell.jpg",
+   "script": null,
+   "light": {
+    "triangles": 40020,
+    "size": [
+     0.93,
+     1.346,
+     0.496
+    ],
+    "pictures": [
+     {
+      "name": "bell_orm",
+      "size": [
+       512,
+       512
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "bell_color",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "bell_normal",
+      "size": [
+       1024,
+       1024
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [],
+    "bytes": 1011384
+   },
+   "full": {
+    "triangles": 59116,
+    "size": [
+     0.93,
+     1.346,
+     0.496
+    ],
+    "pictures": [
+     {
+      "name": "bell_orm",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "bell_color",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     },
+     {
+      "name": "bell_normal",
+      "size": [
+       2048,
+       2048
+      ],
+      "type": "jpeg"
+     }
+    ],
+    "animations": [],
+    "shape_keys": [],
+    "extensions": [],
+    "bytes": 2768748
+   }
+  }
+ ]
+}

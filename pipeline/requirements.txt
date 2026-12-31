@@ -1,0 +1,5 @@
+# enough for build_model.py and for the scenes. Python 3.13 (bpy 5.2 exists for no other version)
+--extra-index-url https://download.blender.org/pypi/
+bpy==5.2.6
+numpy==2.5.5
+pillow==13.0.0

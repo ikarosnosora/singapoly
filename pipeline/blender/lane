@@ -1,0 +1,18 @@
+#!/bin/bash
+# on the rented machine: waits for one of LANES places and for free video memory, then runs the command. The machine shows 128 cores but gives 13.6 (unbound, 128 threads each, everybody gets throttled), 87 GB and one RTX 5090 with 32 GB
+# .lanes/n = how many lanes (default 9), 6 cores each. LOW=1 in front: waits until nobody else waits
+cd "$(dirname "$0")"; mkdir -p .lanes; export OPTIX_CACHE_PATH=${OPTIX_CACHE_PATH:-$PWD/.optix} NVIDIA_DRIVER_CAPABILITIES=all CYCLES_CONCURRENT_STATES_FACTOR=${CYCLES_CONCURRENT_STATES_FACTOR:-.25} OMP_NUM_THREADS=4 OPENBLAS_NUM_THREADS=4 OMP_WAIT_POLICY=PASSIVE; mkdir -p "$OPTIX_CACHE_PATH"
+# the takes of the film never stand behind the reserve pieces, whatever LOW says
+case " $* " in *"film.py "A[123]" "*|*"film.py "[C-JP]" "*|*"film.py 88-towel "*|*"take_city.py hen"*) LOW=0;; esac
+N=$(cat .lanes/n 2>/dev/null || echo 9); W=.lanes/wait-$$; [ "$LOW" = 1 ] && W=.lanes/low-$$; touch $W; trap 'rm -f $W' EXIT
+# free video memory, less 4.3 GB for every scene that is still being built and does not show yet
+room() { a=$(nvidia-smi --query-compute-apps=pid --format=csv,noheader); b=0; for p in $(pgrep -f 'python[0-9.]* (-m )?(film|daily|fx|shots|models)[./]'); do grep -qx "$p" <<< "$a" || b=$((b + 1)); done; echo $(( $(nvidia-smi --query-gpu=memory.free --format=csv,noheader,nounits) - b * 4300 )); }
+while :; do
+  while [ "$LOW" = 1 ] && ls .lanes/wait-* >/dev/null 2>&1; do sleep 1; done
+  # first come, first served: only the two that have waited longest may take a lane
+  k=0; for f in $(ls -tr .lanes/wait-* 2>/dev/null); do [ "$f" = "$W" ] && break; [ -d /proc/${f##*-} ] && k=$((k + 1)); done; [ "$k" -gt 1 ] && [ "$LOW" != 1 ] && { sleep 1; continue; }
+  for i in $(seq $N); do exec 9>.lanes/$i; flock -n 9 || continue
+    exec 8>.lanes/start; flock 8; for k in $(seq 90); do [ "$(room)" -gt 5000 ] && break; sleep 2; done; rm -f $W; ( sleep 1.5 ) & 
+    exec 8>&-; taskset -c $((i * 6))-$((i * 6 + 5)) "$@"; exit $?
+  done; sleep .5
+done

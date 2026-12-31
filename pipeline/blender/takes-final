@@ -1,0 +1,5 @@
+#!/bin/bash
+# on the rented machine:  ./takes-final <at once> <take...>   renders finished takes at film size through the lanes. Resumable; a take that dies (video memory) begins again where it was.
+cd "$(dirname "$0")"; k=$1; shift; export DRESS=1; mkdir -p out/film ../assets/v2/3d
+one() { n=$1; s=$(date +%s); for i in 1 2 3 4 5 6 7 8; do ./lane "${PYTHON:-python}" film.py "$n" final >> "out/film/$n-final.log" 2>&1 && { echo "$(date +%H:%M) $n ok $(( $(date +%s) - s ))s" >> out/film/finals.log; return; }; echo "$(date +%H:%M) $n again: $(grep -E 'Error|rror:' "out/film/$n-final.log" | tail -1 | cut -c1-160)" >> out/film/finals.log; sleep 20; done; echo "$(date +%H:%M) $n GAVE UP" >> out/film/finals.log; }
+export -f one; printf '%s\n' "$@" | xargs -P $k -I{} bash -c 'one {}'

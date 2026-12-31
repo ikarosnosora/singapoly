@@ -1,0 +1,9 @@
+# Shot 6 · a bath toy at first light
+
+Keep the eye on the duck. One slow split in the sun track behind its shoulders, two small incoming rings that disturb its reflection, then let the toy hold perfectly still while the water continues. The first readable sign of land should be light passing through a rising lens. Let a few thick rims catch pink sky as the centres of the sheets go nearly invisible. The last thing left on the beach should be a dark receding tide mark.
+
+Use about 8 cm per scene unit and the capillary length of water (2.7 mm). Evolve a directional spectrum with finite-depth gravity–capillary dispersion. Apply the moving hull's displaced volume and a submerged impulse to a spectral wave solver. Feed sampled heave back into immersion during the swim, then hand control to the held pose. For the city, solve over the shallowing bed and keep the wide horizon, haze and absorbing volume.
+
+Bake the impact in a local 3D particle/grid tank on the 5090. Sample the animated sand from the actual shape keys. Limit the active depth and allow drainage into porous ground. The full theatrical lift of several units in a few frames would otherwise throw a wall of water over everything. Use FLIP with a small PIC fraction, pressure projection, surface tension and a moving hull. Reconstruct a smooth particle level set, carry sparse tips as round drops, and join the outer band back to the displaced sea. Follow thinning and re-entry for transient froth and retain a drying contact history for the sand and turf. Inspect the silhouette and reflections before adding detail.
+
+Cache absolute frames, including handles, so random access and the fast rewind give the same image. Keep the renderer free of simulation dependencies. Check the 30 fps launch between the 15 fps proof frames, the unbroken horizon and beach from the retreating lens, and the return to quiet water. Budget under 12 GB for the solver and ten extra seconds per final frame.

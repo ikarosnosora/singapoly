@@ -1,0 +1,4 @@
+#!/bin/bash
+# ./shot <number> test [t,t,t] | strip | final | encode
+cd "$(dirname "$0")"; while [ "$(sysctl -n kern.memorystatus_level 2>/dev/null || echo 99)" -lt 26 ]; do sleep 3; done
+FIRST=1 nice -n 3 "${PYTHON:-python}" film.py "$@" 2>&1 | grep --line-buffered -vE "^[0-9:.]+ +(render|blend|cycles|bke|wm|color)|^Fra:|^Saved|^$"
